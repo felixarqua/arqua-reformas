@@ -208,123 +208,7 @@ body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--txt);
 .det-nota strong { color:var(--amber); }
 
 /* PRINT */
-
-/* ── PDF COVER PAGE ── */
-.pdf-cover-page {
-  position: relative;
-  width: 100%; height: 100%;
-  display: flex; flex-direction: column;
-  page-break-after: always;
-  min-height: 270mm;
-  overflow: hidden;
-}
-.pdf-cover-img-wrap {
-  position: absolute; inset: 0;
-}
-.pdf-cover-img {
-  width: 100%; height: 100%;
-  object-fit: cover; object-position: center 40%;
-  display: block;
-}
-.pdf-cover-overlay {
-  position: absolute; inset: 0;
-  background: linear-gradient(
-    to bottom,
-    rgba(10,8,6,0.55) 0%,
-    rgba(10,8,6,0.25) 40%,
-    rgba(10,8,6,0.55) 70%,
-    rgba(10,8,6,0.85) 100%
-  );
-}
-.pdf-cover-top {
-  position: relative; z-index: 2;
-  display: flex; align-items: flex-start; justify-content: space-between;
-  padding: 28px 32px 0;
-}
-.pdf-cover-logo { display: flex; align-items: center; gap: 13px; }
-.pdf-logo-mark {
-  width: 42px; height: 42px;
-  background: rgba(196,168,130,0.18);
-  border-radius: 9px;
-  display: grid; grid-template-columns: 1fr 1fr;
-  gap: 3px; padding: 9px;
-}
-.pdf-logo-name {
-  font-family: Playfair Display, serif;
-  font-size: 24pt; font-weight: 700; color: #F8F4EE;
-  letter-spacing: -1px; line-height: 1;
-}
-.pdf-logo-sub {
-  font-size: 7pt; color: rgba(248,244,238,0.65);
-  letter-spacing: 0.18em; text-transform: uppercase; margin-top: 3px;
-}
-.pdf-cover-ref { text-align: right; }
-.pdf-ref-lbl { font-size: 7pt; color: rgba(248,244,238,0.55); text-transform: uppercase; letter-spacing: .1em; }
-.pdf-ref-val { font-size: 9pt; color: #C4A882; margin-top: 2px; font-weight: 500; }
-.pdf-cover-center {
-  position: relative; z-index: 2;
-  flex: 1; display: flex; flex-direction: column;
-  justify-content: center; padding: 20px 32px;
-}
-.pdf-cover-pretitle {
-  font-size: 9pt; color: rgba(248,244,238,0.65);
-  text-transform: uppercase; letter-spacing: 0.2em; margin-bottom: 10px;
-}
-.pdf-cover-title {
-  font-family: Playfair Display, serif;
-  font-size: 28pt; font-weight: 700; color: #F8F4EE;
-  letter-spacing: -1px; line-height: 1.15; margin-bottom: 8px;
-}
-.pdf-cover-addr {
-  font-size: 11pt; color: rgba(248,244,238,0.7);
-}
-.pdf-cover-bottom {
-  position: relative; z-index: 2;
-  padding: 0 32px 28px;
-}
-.pdf-cover-client {
-  border-top: 1px solid rgba(196,168,130,0.35);
-  padding-top: 16px; margin-bottom: 16px;
-}
-.pdf-cover-client-row {
-  display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 12px;
-}
-.pdf-cli-lbl { font-size: 7pt; color: rgba(248,244,238,0.55); text-transform: uppercase; letter-spacing: .1em; margin-bottom: 3px; }
-.pdf-cli-val { font-size: 9.5pt; color: #F8F4EE; font-weight: 500; }
-.pdf-cover-totals {
-  background: rgba(248,244,238,0.08);
-  border: 1px solid rgba(196,168,130,0.3);
-  border-radius: 10px;
-  padding: 14px 20px;
-  display: flex; align-items: center; gap: 0;
-}
-.pdf-tot-item { flex: 1; }
-.pdf-tot-sep { width: 1px; background: rgba(196,168,130,0.3); align-self: stretch; margin: 0 20px; }
-.pdf-tot-lbl { font-size: 7pt; color: rgba(248,244,238,0.55); text-transform: uppercase; letter-spacing: .1em; margin-bottom: 5px; }
-.pdf-tot-val { font-family: DM Mono, monospace; font-size: 13pt; font-weight: 600; color: #F8F4EE; }
-.pdf-tot-main .pdf-tot-lbl { color: #C4A882; }
-.pdf-tot-accent { color: #C4A882 !important; font-size: 15pt !important; font-weight: 700 !important; }
-
-/* Summary page */
-.pdf-summary-page { font-family: DM Sans, sans-serif; color: #1A1410; padding: 0; break-before: page; }
-.pdf-sum-hd { display: flex; align-items: center; justify-content: space-between; padding-bottom: 16px; margin-bottom: 18px; border-bottom: 2px solid #1A1410; }
-.pdf-sum-client { display: flex; gap: 16px; font-size: 9pt; color: #3D3530; background: #F8F4EE; border-radius: 8px; padding: 10px 14px; margin-bottom: 18px; flex-wrap: wrap; }
-.pdf-sum-table-wrap { border: 1px solid #E6DDD2; border-radius: 9px; overflow: hidden; margin-bottom: 18px; }
-.pdf-sum-table-hd { background: #F0EBE3; padding: 9px 14px; font-size: 7.5pt; font-weight: 600; color: #8A7E74; text-transform: uppercase; letter-spacing: .1em; border-bottom: 1px solid #E6DDD2; }
-.pdf-sum-table-wrap table td { padding: 8px 14px; border-bottom: 1px solid #F0EBE3; }
-.pdf-sum-table-wrap table tr:last-child td { border-bottom: none; }
-.pdf-sum-totals { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 18px; }
-.pdf-sum-breakdown { border: 1px solid #E6DDD2; border-radius: 9px; padding: 14px 16px; }
-.pdf-sum-bd-title { font-size: 7.5pt; font-weight: 600; color: #8A7E74; text-transform: uppercase; letter-spacing: .1em; margin-bottom: 10px; }
-.pdf-sum-grand { background: #1A1410; border-radius: 9px; padding: 20px; display: flex; flex-direction: column; justify-content: center; }
-.pdf-sum-grand-lbl { font-family: Playfair Display, serif; font-size: 11pt; font-weight: 700; color: #F8F4EE; margin-bottom: 3px; }
-.pdf-sum-grand-sub { font-size: 7.5pt; color: #8A7E74; margin-bottom: 10px; }
-.pdf-sum-grand-val { font-family: DM Mono, monospace; font-size: 20pt; font-weight: 700; color: #C4A882; letter-spacing: -0.5px; line-height: 1; }
-.pdf-sum-grand-caps { font-size: 8pt; color: #8A7E74; margin-top: 8px; }
-.pdf-sum-foot { display: flex; justify-content: space-between; align-items: center; padding-top: 12px; border-top: 1px solid #E6DDD2; font-size: 7.5pt; color: #8A7E74; }
-
 @media print {
-
   @page { margin: 14mm 13mm; size: A4; }
   @page { margin:15mm 13mm; size:A4; }
   * { -webkit-print-color-adjust:exact !important; print-color-adjust:exact !important; }
@@ -333,7 +217,7 @@ body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--txt);
   .main { overflow:visible !important; }
   .content { overflow:visible !important; padding:0 !important; }
   body { background:#fff !important; }
-  .print-cover { display:block !important; page-break-after: always; }
+  .print-cover { display:block !important; page-break-after:always; }
   .p-card { display:none !important; }
   .p-card.pdf-inc { display:block !important; break-before:auto; }
   .itr { display:none !important; }
@@ -352,7 +236,7 @@ body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--txt);
 }
 .print-cover { display:none; }
 #print-summary { display:none; }
-@media print { #print-summary { display:block !important; break-before: page; } }
+@media print { #print-summary { display:block !important; } }
 
 /* ── ARQUA brand overrides ── */
 .sb-head { border-bottom: 1.5px solid var(--ink) !important; }
@@ -479,9 +363,49 @@ body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--txt);
 
 #nlm-helper { transition: all .2s; }
 
-/* ── AUDIO MODULE ── */
-.btn-audio{background:#5B21B6;color:#fff;border-color:#5B21B6;font-weight:500;}
-.btn-audio:hover{background:#4C1D95;}
+.pdf-cover-page{position:relative;width:100%;min-height:270mm;display:flex;flex-direction:column;overflow:hidden;}
+.pdf-cover-img-wrap{position:absolute;inset:0;}
+.pdf-cover-img{width:100%;height:100%;object-fit:cover;object-position:center 40%;}
+.pdf-cover-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(10,8,6,.58) 0%,rgba(10,8,6,.22) 38%,rgba(10,8,6,.55) 68%,rgba(10,8,6,.88) 100%);}
+.pdf-cover-top{position:relative;z-index:2;display:flex;align-items:flex-start;justify-content:space-between;padding:28px 32px 0;}
+.pdf-cover-logo{display:flex;align-items:center;gap:13px;}
+.pdf-logo-mark{width:42px;height:42px;background:rgba(196,168,130,.18);border-radius:9px;display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:9px;}
+.pdf-logo-name{font-family:'Playfair Display',serif;font-size:24pt;font-weight:700;color:#F8F4EE;letter-spacing:-1px;line-height:1;}
+.pdf-logo-sub{font-size:7pt;color:rgba(248,244,238,.65);letter-spacing:0.18em;text-transform:uppercase;margin-top:3px;}
+.pdf-cover-ref{text-align:right;}
+.pdf-ref-lbl{font-size:7pt;color:rgba(248,244,238,.55);text-transform:uppercase;letter-spacing:.1em;}
+.pdf-ref-val{font-size:9pt;color:#C4A882;margin-top:2px;font-weight:500;}
+.pdf-cover-center{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;justify-content:center;padding:20px 32px;}
+.pdf-cover-pretitle{font-size:9pt;color:rgba(248,244,238,.65);text-transform:uppercase;letter-spacing:.2em;margin-bottom:10px;}
+.pdf-cover-title{font-family:'Playfair Display',serif;font-size:28pt;font-weight:700;color:#F8F4EE;letter-spacing:-1px;line-height:1.15;margin-bottom:8px;}
+.pdf-cover-addr{font-size:11pt;color:rgba(248,244,238,.7);}
+.pdf-cover-bottom{position:relative;z-index:2;padding:0 32px 28px;}
+.pdf-cover-client-row{border-top:1px solid rgba(196,168,130,.35);padding-top:16px;margin-bottom:16px;display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:12px;}
+.pdf-cli-lbl{font-size:7pt;color:rgba(248,244,238,.55);text-transform:uppercase;letter-spacing:.1em;margin-bottom:3px;}
+.pdf-cli-val{font-size:9.5pt;color:#F8F4EE;font-weight:500;}
+.pdf-cover-totals{background:rgba(248,244,238,.08);border:1px solid rgba(196,168,130,.3);border-radius:10px;padding:14px 20px;display:flex;align-items:center;}
+.pdf-tot-item{flex:1;}
+.pdf-tot-sep{width:1px;background:rgba(196,168,130,.3);align-self:stretch;margin:0 20px;}
+.pdf-tot-lbl{font-size:7pt;color:rgba(248,244,238,.55);text-transform:uppercase;letter-spacing:.1em;margin-bottom:5px;}
+.pdf-tot-val{font-family:'DM Mono',monospace;font-size:13pt;font-weight:600;color:#F8F4EE;}
+.pdf-tot-accent{color:#C4A882 !important;font-size:15pt !important;font-weight:700 !important;}
+.pdf-summary-page{font-family:'DM Sans',sans-serif;color:#1A1410;break-before:page;}
+.pdf-sum-hd{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;margin-bottom:18px;border-bottom:2px solid #1A1410;}
+.pdf-sum-client{display:flex;gap:16px;font-size:9pt;color:#3D3530;background:#F8F4EE;border-radius:8px;padding:10px 14px;margin-bottom:18px;flex-wrap:wrap;}
+.pdf-sum-table-wrap{border:1px solid #E6DDD2;border-radius:9px;overflow:hidden;margin-bottom:18px;}
+.pdf-sum-table-hd{background:#F0EBE3;padding:9px 14px;font-size:7.5pt;font-weight:600;color:#8A7E74;text-transform:uppercase;letter-spacing:.1em;border-bottom:1px solid #E6DDD2;}
+.pdf-sum-table-wrap table td{padding:8px 14px;border-bottom:1px solid #F0EBE3;}
+.pdf-sum-table-wrap table tr:last-child td{border-bottom:none;}
+.pdf-sum-totals{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px;}
+.pdf-sum-breakdown{border:1px solid #E6DDD2;border-radius:9px;padding:14px 16px;}
+.pdf-sum-bd-title{font-size:7.5pt;font-weight:600;color:#8A7E74;text-transform:uppercase;letter-spacing:.1em;margin-bottom:10px;}
+.pdf-sum-grand{background:#1A1410;border-radius:9px;padding:20px;display:flex;flex-direction:column;justify-content:center;}
+.pdf-sum-grand-lbl{font-family:'Playfair Display',serif;font-size:11pt;font-weight:700;color:#F8F4EE;margin-bottom:3px;}
+.pdf-sum-grand-sub{font-size:7.5pt;color:#8A7E74;margin-bottom:10px;}
+.pdf-sum-grand-val{font-family:'DM Mono',monospace;font-size:20pt;font-weight:700;color:#C4A882;letter-spacing:-.5px;line-height:1;}
+.pdf-sum-grand-caps{font-size:8pt;color:#8A7E74;margin-top:8px;}
+.pdf-sum-foot{display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid #E6DDD2;font-size:7.5pt;}
+
 
 .ao{display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,0.5);align-items:center;justify-content:center;}
 .ao.open{display:flex;}
@@ -497,18 +421,14 @@ body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--txt);
 .am-inp:focus{border-color:#C4A882;}
 .am-inp::placeholder{color:#8A7E74;}
 .am-row{display:flex;gap:8px;align-items:center;}
-
-/* Dropzone */
 .am-drop{border:2px dashed #E6DDD2;border-radius:12px;padding:28px 20px;text-align:center;cursor:pointer;transition:all .18s;background:#F8F4EE;}
 .am-drop:hover,.am-drop.over{border-color:#C4A882;background:#F5EFE6;}
 .am-drop-icon{font-size:28px;margin-bottom:6px;}
 .am-drop-txt{font-size:13.5px;color:#3D3530;font-weight:500;}
 .am-drop-sub{font-size:11.5px;color:#8A7E74;margin-top:3px;}
 .am-file-chip{background:#F0EBE3;border-radius:8px;padding:8px 14px;font-size:12.5px;color:#3D3530;display:flex;align-items:center;justify-content:space-between;margin-top:8px;}
-
-/* Steps pipeline */
-.am-pipeline{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:18px;}
-.am-step{border-radius:10px;padding:10px 12px;border:1px solid #E6DDD2;background:#F8F4EE;position:relative;}
+.am-pipeline{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:4px;}
+.am-step{border-radius:10px;padding:10px 12px;border:1px solid #E6DDD2;background:#F8F4EE;}
 .am-step.active{border-color:#C4A882;background:#FDF8F2;}
 .am-step.done{border-color:#7A9E8E;background:#F0F7F2;}
 .am-step.error{border-color:#C87070;background:#FDF2F2;}
@@ -520,20 +440,13 @@ body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--txt);
 .am-step-sub{font-size:10px;color:#8A7E74;line-height:1.4;}
 .am-progress{height:3px;background:#E6DDD2;border-radius:2px;margin-top:6px;overflow:hidden;}
 .am-bar{height:100%;background:#C4A882;border-radius:2px;width:0%;transition:width .5s;}
-
-/* Status */
 .am-status{border-radius:9px;padding:11px 14px;font-size:12.5px;line-height:1.6;display:none;margin-top:10px;}
 .am-status.loading{display:block;background:#FDF8F2;color:#7A5C2E;border:1px solid #E6DDD2;}
 .am-status.done{display:block;background:#F0F7F2;color:#2A6B3C;border:1px solid #9CCFB0;}
 .am-status.error{display:block;background:#FDF2F2;color:#9B2D2D;border:1px solid #F4B5B5;}
-
-/* Transcript */
 .am-transcript{background:#F8F4EE;border:1px solid #E6DDD2;border-radius:9px;padding:12px 14px;font-size:11.5px;color:#3D3530;line-height:1.7;max-height:160px;overflow-y:auto;font-family:'DM Mono',monospace;white-space:pre-wrap;display:none;margin-top:8px;}
 .am-transcript.vis{display:block;}
-
-/* Results */
-.am-results{margin-top:8px;display:none;}
-.am-results.vis{display:block;}
+.am-results{margin-top:8px;}
 .am-result{display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:8px;margin-bottom:5px;font-size:12px;border:1px solid #E6DDD2;background:#F8F4EE;}
 .am-result.hi{background:#F0F7F2;border-color:#9CCFB0;}
 .am-result.lo{background:#FFF9F0;border-color:#F4D5A0;}
@@ -547,27 +460,19 @@ body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--txt);
 .conf-alta{background:#dcfce7;color:#166534;}
 .conf-media{background:#fef9c3;color:#854d0e;}
 .conf-baja{background:#fee2e2;color:#991b1b;}
-
-/* Footer */
 .am-ft{padding:14px 24px;border-top:1px solid #F0EBE3;display:flex;gap:8px;justify-content:flex-end;flex-shrink:0;}
 .am-btn{padding:8px 16px;border-radius:8px;font-family:'DM Sans',sans-serif;font-size:12.5px;font-weight:500;cursor:pointer;border:1px solid;transition:all .18s;}
 .am-btn-ghost{background:transparent;color:#3D3530;border-color:#E6DDD2;}
 .am-btn-ghost:hover{background:#F0EBE3;}
 .am-btn-run{background:#1A1410;color:#F8F4EE;border-color:#1A1410;}
 .am-btn-run:hover{background:#2C2825;}
-.am-btn-run:disabled{opacity:.35;pointer-events:none;}
+.am-btn-run:disabled,.am-btn-import:disabled{opacity:.35;pointer-events:none;}
 .am-btn-import{background:#7A9E8E;color:#fff;border-color:#7A9E8E;}
 .am-btn-import:hover{background:#5E8475;}
-.am-btn-import:disabled{opacity:.35;pointer-events:none;}
 .am-btn-pdf{background:#5B21B6;color:#fff;border-color:#5B21B6;}
 .am-btn-pdf:hover{background:#4C1D95;}
 .am-btn-pdf:disabled{opacity:.35;pointer-events:none;}
 
-
-@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
-.ao-tab{padding:8px 16px;background:none;border:none;border-bottom:2px solid transparent;margin-bottom:-1.5px;font-family:'DM Sans',sans-serif;font-size:12.5px;font-weight:500;color:#8A7E74;cursor:pointer;transition:all .18s;}
-.ao-tab.ao-tab-on{color:#1A1410;font-weight:600;border-bottom-color:#C4A882;}
-.ao-tab:hover:not(.ao-tab-on){color:#3D3530;}
 </style>
 </head>
 <body>
@@ -615,7 +520,7 @@ body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--txt);
       <div class="tb-actions">
         <button class="btn btn-ghost" onclick="clearAll()">Limpiar mediciones</button>
         <button class="btn btn-ghost" onclick="selAllPdf(true)">Sel. todas PDF</button>
-        <button class="btn btn-audio" onclick="openAudio()">&#x1F3A4; Audio IA</button>
+        <button class="btn btn-audio" onclick="openAudio()" title="Importar mediciones desde audio con IA">&#x1F3A4; Audio IA</button>
         <button class="btn btn-ghost" onclick="doPrint()" style="border-color:var(--border2)">&#x1F5B6; PDF selección</button>
         <button class="btn btn-pdf" onclick="doPrintTotal()">&#x1F5B6; Presupuesto total</button>
       </div>
@@ -634,140 +539,60 @@ body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--txt);
    <button class="am-hd-close" onclick="closeAudio()">&#x2715;</button>
   </div>
   <div class="am-bd">
-
-   <!-- TABS -->
-   <div style="display:flex;gap:0;border-bottom:1.5px solid #F0EBE3;margin-bottom:18px">
-    <button id="aot-mic" onclick="aoTab('mic')" class="ao-tab ao-tab-on">&#x1F399; Micr&#xF3;fono</button>
-    <button id="aot-file" onclick="aoTab('file')" class="ao-tab">&#x1F4C1; Archivo</button>
-    <button id="aot-text" onclick="aoTab('text')" class="ao-tab">&#x1F4DD; Texto</button>
-   </div>
-
-   <!-- ── TAB: MIC ── -->
-   <div id="ao-pane-mic">
-    <div class="am-sec">
-     <div class="am-lbl">Habla directamente desde obra &mdash; gratis, sin API key</div>
-     <div style="background:#F5F3FF;border:1px solid #DDD6FE;border-radius:10px;padding:14px 16px;margin-bottom:12px;font-size:12px;color:#4C1D95;line-height:1.6">
-      <strong>C&#xF3;mo funciona:</strong> Pulsa <em>Iniciar dictado</em>, habla con normalidad describiendo las mediciones de la visita de obra.
-      La transcripci&#xF3;n aparece en tiempo real. Cuando termines pulsa <em>Parar</em> y luego <em>Analizar con IA</em>.
-      <br><span style="font-size:11px;color:#6D28D9;margin-top:4px;display:block">&#9432; Solo funciona en Chrome y Edge. Requiere permiso de micr&#xF3;fono.</span>
-     </div>
-     <div style="display:flex;gap:8px;margin-bottom:10px;align-items:center">
-      <button class="am-btn" id="ao-mic-btn" onclick="aoMicToggle()" style="background:#5B21B6;color:#fff;border-color:#5B21B6;display:flex;align-items:center;gap:6px;font-size:13px;padding:9px 16px">
-       <span id="ao-mic-icon">&#x25CF;</span> <span id="ao-mic-lbl">Iniciar dictado</span>
-      </button>
-      <div id="ao-mic-indicator" style="display:none;align-items:center;gap:6px;font-size:12px;color:#5B21B6">
-       <span style="width:8px;height:8px;border-radius:50%;background:#5B21B6;animation:pulse 1s infinite"></span>
-       Escuchando&hellip;
-      </div>
-     </div>
-     <div class="am-lbl" style="margin-bottom:6px">Transcripci&#xF3;n en tiempo real</div>
-     <textarea id="ao-mic-text" class="am-inp" rows="7" placeholder="La transcripci&#xF3;n aparecer&#xE1; aqu&#xED; mientras hablas. Tambi&#xE9;n puedes escribir o editar manualmente." style="width:100%;resize:vertical;line-height:1.6;font-size:12.5px"></textarea>
-     <div style="display:flex;justify-content:space-between;align-items:center;margin-top:5px">
-      <span style="font-size:11px;color:#8A7E74">Puedes corregir el texto antes de analizar</span>
-      <span id="ao-mic-chars" style="font-size:11px;color:#8A7E74;font-family:'DM Mono',monospace">0 car.</span>
-     </div>
+   <div class="am-sec">
+    <div class="am-lbl">API Key de Gemini <span style="font-weight:400;color:#8A7E74">&#x2014; gratuita en aistudio.google.com</span></div>
+    <div class="am-row">
+     <input class="am-inp" type="password" id="ao-key" placeholder="AIzaSy..." autocomplete="off" style="flex:1" oninput="aoKeyInput()">
+     <button class="am-btn am-btn-ghost" onclick="aoToggleKey()" style="padding:8px 11px">&#x1F441;</button>
     </div>
-    <div class="am-sec">
-     <div class="am-lbl">API Key de Anthropic <span style="font-weight:400;color:#8A7E74">&#x2014; para extraer mediciones del texto</span></div>
-     <div class="am-row">
-      <input class="am-inp" type="password" id="ao-key-mic" placeholder="sk-ant-api03-..." autocomplete="off" style="flex:1">
-      <button class="am-btn am-btn-ghost" onclick="aoEyeToggle('ao-key-mic')" style="padding:8px 11px">&#x1F441;</button>
-     </div>
-     <div style="font-size:11px;color:#8A7E74;margin-top:5px">La transcripci&#xF3;n es <strong>gratuita</strong>. La API key solo se usa para que Claude extraiga las mediciones del texto.</div>
+    <div style="display:flex;align-items:center;justify-content:space-between;margin-top:7px">
+     <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:11.5px;color:#3D3530">
+      <input type="checkbox" id="ao-save-key" onchange="aoToggleSave(this.checked)" style="accent-color:#7A9E8E;width:13px;height:13px">
+      Recordar clave en este navegador
+     </label>
+     <span id="ao-key-status" style="font-size:11px;color:#7A9E8E;display:none">&#x2713; Guardada</span>
+    </div>
+    <div style="font-size:11px;color:#8A7E74;margin-top:5px;line-height:1.6">
+     Clave <strong>gratuita</strong>: ve a <strong><a href="https://aistudio.google.com" target="_blank" style="color:#5B21B6;text-decoration:none">aistudio.google.com</a></strong> &rarr; Get API key &rarr; Create API key. Usa tu cuenta Google de ARQUA.
     </div>
    </div>
-
-   <!-- ── TAB: FILE ── -->
-   <div id="ao-pane-file" style="display:none">
-    <div class="am-sec">
-     <div class="am-lbl">Audio de la visita de obra</div>
-     <div class="am-drop" id="ao-drop"
-      onclick="document.getElementById('ao-file').click()"
-      ondragover="event.preventDefault();this.classList.add('over')"
-      ondragleave="this.classList.remove('over')"
-      ondrop="aoDrop(event)">
-      <div class="am-drop-icon">&#x1F3A4;</div>
-      <div class="am-drop-txt">Arrastra o pulsa para seleccionar el audio</div>
-      <div class="am-drop-sub">MP3 &middot; WAV &middot; M4A &middot; WEBM &middot; OGG &middot; m&#xE1;x. 100 MB</div>
-     </div>
-     <input type="file" id="ao-file" accept="audio/*" style="display:none" onchange="aoFileSet(this.files[0])">
-     <div class="am-file-chip" id="ao-chip" style="display:none">
-      <span id="ao-fname">&#x2014;</span>
-      <span id="ao-fsize" style="font-size:11px;color:#8A7E74"></span>
-     </div>
+   <div class="am-sec">
+    <div class="am-lbl">Audio de la visita de obra</div>
+    <div class="am-drop" id="ao-drop"
+     onclick="document.getElementById('ao-file').click()"
+     ondragover="event.preventDefault();this.classList.add('over')"
+     ondragleave="this.classList.remove('over')"
+     ondrop="aoDrop(event)">
+     <div class="am-drop-icon">&#x1F3A4;</div>
+     <div class="am-drop-txt">Arrastra o pulsa para seleccionar el audio</div>
+     <div class="am-drop-sub">MP3 &middot; WAV &middot; M4A &middot; WEBM &middot; OGG &middot; m&#xE1;x. 100 MB</div>
     </div>
-    <div class="am-sec">
-     <div class="am-lbl">API Key de Gemini <span style="font-weight:400;color:#8A7E74">&#x2014; gratuita en aistudio.google.com</span></div>
-     <div class="am-row">
-      <input class="am-inp" type="password" id="ao-key" placeholder="AIzaSy..." autocomplete="off" style="flex:1" oninput="aoKeyInput()">
-      <button class="am-btn am-btn-ghost" onclick="aoEyeToggle('ao-key')" style="padding:8px 11px" title="Mostrar/ocultar">&#x1F441;</button>
-     </div>
-     <div style="display:flex;align-items:center;justify-content:space-between;margin-top:7px">
-      <label style="display:flex;align-items:center;gap:6px;cursor:pointer;font-size:11.5px;color:#3D3530">
-       <input type="checkbox" id="ao-save-key" onchange="aoToggleSave(this.checked)" style="accent-color:#7A9E8E;width:13px;height:13px">
-       Recordar clave en este navegador
-      </label>
-      <span id="ao-key-status" style="font-size:11px;color:#7A9E8E;display:none">&#x2713; Guardada</span>
-     </div>
-     <div style="font-size:11px;color:#8A7E74;margin-top:5px;line-height:1.6">
-      Clave <strong>gratuita</strong>: ve a <strong><a href="https://aistudio.google.com" target="_blank" style="color:#5B21B6;text-decoration:none">aistudio.google.com</a></strong> &rarr; Get API key &rarr; Create API key. Usa tu cuenta Google de ARQUA.
-     </div>
-     <div style="font-size:11px;color:#8A7E74;margin-top:5px;line-height:1.6">Obt&#xE9;n tu clave en <strong>console.anthropic.com</strong> &rarr; API Keys. Coste aprox. <strong>0,05&ndash;0,15 &euro;</strong> por audio de visita.</div>
+    <input type="file" id="ao-file" accept="audio/*" style="display:none" onchange="aoFileSet(this.files[0])">
+    <div class="am-file-chip" id="ao-chip" style="display:none">
+     <span id="ao-fname">&#x2014;</span>
+     <span id="ao-fsize" style="font-size:11px;color:#8A7E74"></span>
     </div>
    </div>
-
-   <!-- ── TAB: TEXT ── -->
-   <div id="ao-pane-text" style="display:none">
-    <div class="am-sec">
-     <div class="am-lbl">Pega texto: transcripci&#xF3;n de Google Docs, email, notas de obra&hellip;</div>
-     <textarea class="am-inp" id="ao-text-input" rows="8" placeholder="Pega aqu&#xED; la transcripci&#xF3;n de Google Docs, Otter.ai, email con mediciones, notas de obra, acta de reuni&#xF3;n..." style="width:100%;resize:vertical;line-height:1.6;font-size:12.5px"></textarea>
-     <div style="display:flex;justify-content:space-between;margin-top:5px">
-      <span style="font-size:11px;color:#8A7E74">Compatible con cualquier transcripci&#xF3;n de Google Docs, Meet, Otter.ai&hellip;</span>
-      <span id="ao-txt-chars" style="font-size:11px;color:#8A7E74;font-family:'DM Mono',monospace">0 car.</span>
-     </div>
-    </div>
-    <div class="am-sec">
-     <div class="am-lbl">API Key de Anthropic</div>
-     <div class="am-row">
-      <input class="am-inp" type="password" id="ao-key-text" placeholder="sk-ant-api03-..." autocomplete="off" style="flex:1">
-      <button class="am-btn am-btn-ghost" onclick="aoEyeToggle('ao-key-text')" style="padding:8px 11px">&#x1F441;</button>
-     </div>
-     <div style="font-size:11px;color:#8A7E74;margin-top:5px">Coste estimado por an&#xE1;lisis de texto: <strong>0,01&ndash;0,03 &euro;</strong>.</div>
-    </div>
-   </div>
-
-   <!-- PIPELINE -->
-   <div class="am-sec" id="ao-pipeline" style="display:none">
-    <div class="am-lbl">Proceso</div>
+   <div class="am-sec">
+    <div class="am-lbl">Proceso autom&#xE1;tico</div>
     <div class="am-pipeline">
-     <div class="am-step" id="step1"><div class="am-step-num">1</div><div class="am-step-lbl">Transcripci&#xF3;n</div><div class="am-step-sub">Audio &rarr; texto literal</div><div class="am-progress"><div class="am-bar" id="bar1"></div></div></div>
-     <div class="am-step" id="step2"><div class="am-step-num">2</div><div class="am-step-lbl">Extracci&#xF3;n</div><div class="am-step-sub">Detecta mediciones</div><div class="am-progress"><div class="am-bar" id="bar2"></div></div></div>
+     <div class="am-step" id="step1"><div class="am-step-num">1</div><div class="am-step-lbl">Transcripci&#xF3;n</div><div class="am-step-sub">Claude transcribe literal</div><div class="am-progress"><div class="am-bar" id="bar1"></div></div></div>
+     <div class="am-step" id="step2"><div class="am-step-num">2</div><div class="am-step-lbl">Extracci&#xF3;n</div><div class="am-step-sub">Identifica mediciones</div><div class="am-progress"><div class="am-bar" id="bar2"></div></div></div>
      <div class="am-step" id="step3"><div class="am-step-num">3</div><div class="am-step-lbl">Asignaci&#xF3;n BC3</div><div class="am-step-sub">Mapea al cat&#xE1;logo</div><div class="am-progress"><div class="am-bar" id="bar3"></div></div></div>
      <div class="am-step" id="step4"><div class="am-step-num">4</div><div class="am-step-lbl">Listo</div><div class="am-step-sub">Revisa e importa</div><div class="am-progress"><div class="am-bar" id="bar4"></div></div></div>
     </div>
    </div>
-
-   <!-- BORRAR DICTADO — siempre visible cuando hay datos -->
-   <div id="ao-clear-row" style="display:none;justify-content:flex-end;margin-bottom:4px">
-    <button class="am-btn" onclick="aoClearDictado()" style="font-size:12px;padding:6px 14px;background:#FDF2F2;border-color:#F4B5B5;color:#9B2D2D;display:flex;align-items:center;gap:5px">
-     &#x1F5D1;&nbsp; Borrar dictado
-    </button>
-   </div>
    <div class="am-status" id="ao-status"></div>
-
-   <!-- TRANSCRIPT OUTPUT -->
    <div id="ao-tr-sec" style="display:none" class="am-sec">
     <div class="am-lbl" style="display:flex;align-items:center;justify-content:space-between;gap:6px">
      <span>Transcripci&#xF3;n literal del audio</span>
      <div style="display:flex;gap:6px">
-      <button class="am-btn" onclick="aoClearDictado()" style="font-size:11px;padding:4px 10px;background:#FDF2F2;border-color:#F4B5B5;color:#9B2D2D" title="Borrar transcripci&#xF3;n y resultados">&#x1F5D1; Borrar dictado</button>
-      <button class="am-btn am-btn-pdf" id="ao-pdf-btn" onclick="aoPrintTranscript()" style="font-size:11px;padding:4px 10px" disabled>&#x1F5B6; PDF de control</button>
+      <button class="am-btn" onclick="aoClearDictado()" style="font-size:11px;padding:4px 10px;background:#FDF2F2;border-color:#F4B5B5;color:#9B2D2D">&#x1F5D1; Borrar</button>
+      <button class="am-btn am-btn-pdf" id="ao-pdf-btn" onclick="aoPrintTranscript()" style="font-size:11px;padding:4px 10px" disabled>&#x1F5B6; PDF control</button>
      </div>
     </div>
     <div class="am-transcript" id="ao-transcript"></div>
    </div>
-
-   <!-- RESULTS -->
    <div id="ao-res-sec" style="display:none" class="am-sec">
     <div class="am-lbl" style="display:flex;align-items:center;justify-content:space-between">
      <span>Mediciones detectadas</span>
@@ -777,17 +602,26 @@ body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--txt);
     </div>
     <div class="am-results vis" id="ao-results"></div>
    </div>
-
-  </div><!-- /am-bd -->
+  </div>
   <div class="am-ft">
    <button class="am-btn am-btn-ghost" onclick="closeAudio()">Cerrar</button>
-   <button class="am-btn am-btn-run" id="ao-run-btn" onclick="aoDispatch()" disabled>&#x25B6; Analizar</button>
+   <button class="am-btn am-btn-run" id="ao-run-btn" onclick="aoRun()" disabled>&#x25B6; Analizar audio</button>
    <button class="am-btn am-btn-import" id="ao-imp-btn" onclick="aoImport()" disabled>&#x2713; Importar mediciones</button>
   </div>
  </div>
+</div>
 <!-- ═══ /AUDIO MODAL ═══ -->
 
 <div class="print-cover" id="print-cover"></div>
+
+<script type="module">
+/* Load Gemini SDK and expose globally */
+import { GoogleGenerativeAI } from 'https://esm.run/@google/generative-ai';
+window._GoogleGenerativeAI = GoogleGenerativeAI;
+window._geminiReady = true;
+console.log('Gemini SDK loaded');
+</script>
+
 <script>
 const PARTIDAS = [
 {key:"C01",nombre:"C01 · Actuaciones previas",capitulos:[
@@ -2113,13 +1947,8 @@ function doPrintTotal(){
 }
 
 
-function doPrint(){
-  // Mark only selected caps
-  buildAndPrint(false);
-}
-
+function doPrint(){ buildAndPrint(false); }
 function doPrintTotal(){
-  // Mark ALL caps with medicion
   PARTIDAS.forEach(function(p){
     if(capTot(p)>0){
       S.pdfCap[p.key]=true;
@@ -2133,108 +1962,74 @@ function doPrintTotal(){
   });
   buildAndPrint(true);
 }
-
 function buildAndPrint(isTotal){
-  var g=grandTot();
-  var o=S.obra;
+  var g=grandTot(), o=S.obra;
   var d=new Date().toLocaleDateString('es-ES',{year:'numeric',month:'long',day:'numeric'});
-
-  /* ── PORTADA a página completa ── */
   var cover=document.getElementById('print-cover');
   cover.innerHTML=
-    // Imagen de fondo a toda página (unsplash obra construction)
     '<div class="pdf-cover-page">'+
       '<div class="pdf-cover-img-wrap">'+
-        '<img class="pdf-cover-img" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=80&auto=format&fit=crop" alt="obra" onerror="this.style.display=\'none\'">'+
+        '<img class="pdf-cover-img" src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1200&q=80&auto=format&fit=crop" alt="">'+
         '<div class="pdf-cover-overlay"></div>'+
       '</div>'+
-      // Top bar: logo ARQUA
       '<div class="pdf-cover-top">'+
         '<div class="pdf-cover-logo">'+
-          '<div class="pdf-logo-mark">'+
-            '<div style="background:#C4A882;border-radius:2px"></div>'+
-            '<div style="background:#7A9E8E;border-radius:2px"></div>'+
-            '<div style="background:#7A9E8E;border-radius:2px"></div>'+
-            '<div style="background:#C4A882;opacity:.45;border-radius:2px"></div>'+
-          '</div>'+
-          '<div>'+
-            '<div class="pdf-logo-name">ARQUA</div>'+
-            '<div class="pdf-logo-sub">REFORMAS &amp; PROYECTOS</div>'+
-          '</div>'+
+          '<div class="pdf-logo-mark"><div style="background:#C4A882;border-radius:2px"></div><div style="background:#7A9E8E;border-radius:2px"></div><div style="background:#7A9E8E;border-radius:2px"></div><div style="background:#C4A882;opacity:.45;border-radius:2px"></div></div>'+
+          '<div><div class="pdf-logo-name">ARQUA</div><div class="pdf-logo-sub">REFORMAS &amp; PROYECTOS</div></div>'+
         '</div>'+
-        '<div class="pdf-cover-ref">'+
-          '<div class="pdf-ref-lbl">Referencia</div>'+
-          '<div class="pdf-ref-val">'+(o.referencia||d)+'</div>'+
-        '</div>'+
+        '<div class="pdf-cover-ref"><div class="pdf-ref-lbl">Referencia</div><div class="pdf-ref-val">'+(o.referencia||d)+'</div></div>'+
       '</div>'+
-      // Center: title
       '<div class="pdf-cover-center">'+
         '<div class="pdf-cover-pretitle">Presupuesto de reforma</div>'+
         '<div class="pdf-cover-title">'+(o.nombre||'Proyecto de reforma')+'</div>'+
         '<div class="pdf-cover-addr">'+(o.direccion||'')+'</div>'+
       '</div>'+
-      // Bottom: client data + totals strip
       '<div class="pdf-cover-bottom">'+
-        '<div class="pdf-cover-client">'+
-          '<div class="pdf-cover-client-row">'+
-            '<div class="pdf-cli-item"><div class="pdf-cli-lbl">Propietario</div><div class="pdf-cli-val">'+(o.nombre||'&mdash;')+'</div></div>'+
-            '<div class="pdf-cli-item"><div class="pdf-cli-lbl">Direcci\xf3n</div><div class="pdf-cli-val">'+(o.direccion||'&mdash;')+'</div></div>'+
-            '<div class="pdf-cli-item"><div class="pdf-cli-lbl">T\xe9cnico</div><div class="pdf-cli-val">'+(o.tecnico||'&mdash;')+'</div></div>'+
-            '<div class="pdf-cli-item"><div class="pdf-cli-lbl">Fecha</div><div class="pdf-cli-val">'+d+'</div></div>'+
-          '</div>'+
+        '<div class="pdf-cover-client-row">'+
+          '<div class="pdf-cli-item"><div class="pdf-cli-lbl">Propietario</div><div class="pdf-cli-val">'+(o.nombre||'\u2014')+'</div></div>'+
+          '<div class="pdf-cli-item"><div class="pdf-cli-lbl">Direcci\xf3n</div><div class="pdf-cli-val">'+(o.direccion||'\u2014')+'</div></div>'+
+          '<div class="pdf-cli-item"><div class="pdf-cli-lbl">T\xe9cnico</div><div class="pdf-cli-val">'+(o.tecnico||'\u2014')+'</div></div>'+
+          '<div class="pdf-cli-item"><div class="pdf-cli-lbl">Fecha</div><div class="pdf-cli-val">'+d+'</div></div>'+
         '</div>'+
         '<div class="pdf-cover-totals">'+
           '<div class="pdf-tot-item"><div class="pdf-tot-lbl">Ejecuci\xf3n material</div><div class="pdf-tot-val">'+fmt(g.tem)+'</div></div>'+
           '<div class="pdf-tot-sep"></div>'+
           '<div class="pdf-tot-item"><div class="pdf-tot-lbl">Contrata sin IVA</div><div class="pdf-tot-val">'+fmt(g.cont)+'</div></div>'+
           '<div class="pdf-tot-sep"></div>'+
-          '<div class="pdf-tot-item pdf-tot-main"><div class="pdf-tot-lbl">TOTAL IVA INC.</div><div class="pdf-tot-val pdf-tot-accent">'+fmt(g.tot)+'</div></div>'+
+          '<div class="pdf-tot-item"><div class="pdf-tot-lbl">TOTAL IVA INCLUIDO</div><div class="pdf-tot-val pdf-tot-accent">'+fmt(g.tot)+'</div></div>'+
         '</div>'+
       '</div>'+
     '</div>';
 
-  /* ── RESUMEN FINAL ── */
   var sumEl=document.getElementById('print-summary');
   if(!sumEl){sumEl=document.createElement('div');sumEl.id='print-summary';document.body.appendChild(sumEl);}
   var withData=PARTIDAS.filter(function(p){return capTot(p)>0&&S.pdfCap[p.key];});
   var sumRows=withData.map(function(p,i){
     var val=capTot(p),pct=g.tem>0?(val/g.tem*100):0;
-    return '<tr>'+
-      '<td style="font-size:9pt;color:#8A7E74;width:28px">'+(i+1)+'.</td>'+
+    return '<tr><td style="font-size:9pt;color:#8A7E74;width:28px">'+(i+1)+'.</td>'+
       '<td style="font-size:9.5pt;color:#1A1410">'+p.nombre+'</td>'+
       '<td style="font-family:DM Mono,monospace;text-align:right;font-size:9.5pt;color:#2A6B3C;white-space:nowrap">'+fmt(val)+'</td>'+
-      '<td style="font-size:8.5pt;color:#8A7E74;text-align:right;width:42px">'+pct.toFixed(1)+'%</td>'+
-    '</tr>';
+      '<td style="font-size:8.5pt;color:#8A7E74;text-align:right;width:42px">'+pct.toFixed(1)+'%</td></tr>';
   }).join('');
-
   sumEl.innerHTML=
     '<div class="pdf-summary-page">'+
-      // Header
       '<div class="pdf-sum-hd">'+
         '<div style="display:flex;align-items:center;gap:12px">'+
-          '<div class="pdf-logo-mark" style="width:32px;height:32px;padding:7px">'+
-            '<div style="background:#C4A882;border-radius:2px"></div>'+
-            '<div style="background:#7A9E8E;border-radius:2px"></div>'+
-            '<div style="background:#7A9E8E;border-radius:2px"></div>'+
-            '<div style="background:#C4A882;opacity:.45;border-radius:2px"></div>'+
-          '</div>'+
+          '<div class="pdf-logo-mark" style="width:32px;height:32px;padding:7px"><div style="background:#C4A882;border-radius:2px"></div><div style="background:#7A9E8E;border-radius:2px"></div><div style="background:#7A9E8E;border-radius:2px"></div><div style="background:#C4A882;opacity:.45;border-radius:2px"></div></div>'+
           '<div style="font-family:Playfair Display,serif;font-size:16pt;font-weight:700;color:#1A1410;letter-spacing:-0.5px">ARQUA</div>'+
         '</div>'+
         '<div style="font-family:Playfair Display,serif;font-size:13pt;font-weight:700;color:#1A1410">Resumen del presupuesto</div>'+
       '</div>'+
-      // Client strip
       '<div class="pdf-sum-client">'+
-        '<span><strong>Obra:</strong> '+(o.nombre||'&mdash;')+'</span>'+
-        '<span><strong>Direcci\xf3n:</strong> '+(o.direccion||'&mdash;')+'</span>'+
-        '<span><strong>T\xe9cnico:</strong> '+(o.tecnico||'&mdash;')+'</span>'+
+        '<span><strong>Obra:</strong> '+(o.nombre||'\u2014')+'</span>'+
+        '<span><strong>Direcci\xf3n:</strong> '+(o.direccion||'\u2014')+'</span>'+
+        '<span><strong>T\xe9cnico:</strong> '+(o.tecnico||'\u2014')+'</span>'+
         '<span><strong>Fecha:</strong> '+d+'</span>'+
       '</div>'+
-      // Chapters table
       '<div class="pdf-sum-table-wrap">'+
         '<div class="pdf-sum-table-hd">Cap\xedtulos de obra</div>'+
         '<table style="width:100%;border-collapse:collapse">'+sumRows+'</table>'+
       '</div>'+
-      // Totals 2-col
       '<div class="pdf-sum-totals">'+
         '<div class="pdf-sum-breakdown">'+
           '<div class="pdf-sum-bd-title">Descomposici\xf3n econ\xf3mica</div>'+
@@ -2250,28 +2045,20 @@ function buildAndPrint(isTotal){
           '<div class="pdf-sum-grand-lbl">TOTAL PRESUPUESTO</div>'+
           '<div class="pdf-sum-grand-sub">IVA incluido (21%)</div>'+
           '<div class="pdf-sum-grand-val">'+fmt(g.tot)+'</div>'+
-          '<div class="pdf-sum-grand-caps">'+withData.length+' cap\xedtulos &middot; '+PARTIDAS.length+' totales</div>'+
+          '<div class="pdf-sum-grand-caps">'+withData.length+' cap\xedtulos \xb7 '+PARTIDAS.length+' totales</div>'+
         '</div>'+
       '</div>'+
-      // Footer
       '<div class="pdf-sum-foot">'+
         '<div style="display:flex;align-items:center;gap:7px">'+
-          '<div class="pdf-logo-mark" style="width:14px;height:14px;padding:3px;gap:1.5px">'+
-            '<div style="background:#C4A882;border-radius:1px"></div>'+
-            '<div style="background:#7A9E8E;border-radius:1px"></div>'+
-            '<div style="background:#7A9E8E;border-radius:1px"></div>'+
-            '<div style="background:#C4A882;opacity:.4;border-radius:1px"></div>'+
-          '</div>'+
+          '<div class="pdf-logo-mark" style="width:14px;height:14px;padding:3px;gap:1.5px"><div style="background:#C4A882;border-radius:1px"></div><div style="background:#7A9E8E;border-radius:1px"></div><div style="background:#7A9E8E;border-radius:1px"></div><div style="background:#C4A882;opacity:.4;border-radius:1px"></div></div>'+
           '<span style="font-family:Playfair Display,serif;font-size:9pt;font-weight:700;color:#1A1410">ARQUA</span>'+
-          '<span style="color:#8A7E74"> &middot; Reformas &middot; Estructura BC3 &middot; Precios orientativos 2024\u20132025</span>'+
+          '<span style="color:#8A7E74"> \xb7 Reformas \xb7 Estructura BC3 \xb7 Precios orientativos 2024\u20132025</span>'+
         '</div>'+
-        '<span>'+d+'</span>'+
+        '<span style="color:#8A7E74">'+d+'</span>'+
       '</div>'+
     '</div>';
-
   setTimeout(function(){window.print();sumEl.innerHTML='';},120);
 }
-
 
 function doPrintTotal(){
   // Mark ALL items with medicion for PDF, all caps included
@@ -2451,518 +2238,21 @@ function doPrint(){
 
 
 
-/* ═══ AUDIO MODULE v2 — Gemini API ═══ */
-var _aoFile=null, _aoTranscript='', _aoMeds=[], _aoKey='';
-
-/* Gemini endpoint — gemini-2.0-flash is free tier */
-var GEMINI_MODEL='gemini-2.0-flash';
-function geminiUrl(key){
-  return 'https://generativelanguage.googleapis.com/v1beta/models/'+GEMINI_MODEL+':generateContent?key='+key;
-}
+/* ═══ AUDIO MODULE — Gemini SDK ═══ */
+var _aoFile=null,_aoTranscript='',_aoMeds=[],_aoKey='';
 
 function openAudio(){
-  // Load saved key if exists
-  try {
-    var saved = localStorage.getItem('arqua_gemini_key');
-    if(saved){
-      document.getElementById('ao-key').value = saved;
-      document.getElementById('ao-save-key').checked = true;
-      document.getElementById('ao-key-status').style.display = 'inline';
-    }
-  } catch(e){}
+  try{
+    var k=localStorage.getItem('arqua_gemini_key');
+    if(k){document.getElementById('ao-key').value=k;document.getElementById('ao-save-key').checked=true;document.getElementById('ao-key-status').style.display='inline';}
+  }catch(e){}
   document.getElementById('ao').classList.add('open');
 }
 function closeAudio(){document.getElementById('ao').classList.remove('open');}
-
-function aoDrop(e){
-  e.preventDefault();
-  document.getElementById('ao-drop').classList.remove('over');
-  var f=e.dataTransfer.files[0];
-  if(f) aoFileSet(f);
-}
-
-function aoFileSet(f){
-  if(!f) return;
-  if(f.size>100*1024*1024){aoStatus('error','\u26a0 El archivo supera 100 MB.');return;}
-  _aoFile=f;
-  document.getElementById('ao-chip').style.display='flex';
-  document.getElementById('ao-fname').textContent=f.name;
-  document.getElementById('ao-fsize').textContent=(f.size/1024/1024).toFixed(1)+' MB';
-  document.getElementById('ao-run-btn').disabled=false;
-  aoStatus('','');
-  aoResetSteps();
-}
-
-function aoResetSteps(){
-  [1,2,3,4].forEach(function(n){
-    var s=document.getElementById('step'+n);
-    s.className='am-step';
-    document.getElementById('bar'+n).style.width='0%';
-  });
-  document.getElementById('ao-tr-sec').style.display='none';
-  document.getElementById('ao-res-sec').style.display='none';
-  var cr=document.getElementById('ao-clear-row'); if(cr) cr.style.display='none';
-  document.getElementById('ao-transcript').className='am-transcript';
-  document.getElementById('ao-transcript').textContent='';
-  document.getElementById('ao-results').innerHTML='';
-  document.getElementById('ao-imp-btn').disabled=true;
-  document.getElementById('ao-pdf-btn').disabled=true;
-  _aoTranscript=''; _aoMeds=[];
-}
-
-function aoStep(n,state,barPct){
-  var s=document.getElementById('step'+n);
-  s.className='am-step '+(state||'');
-  if(barPct!==undefined) document.getElementById('bar'+n).style.width=barPct+'%';
-}
-
-function aoStatus(type,msg){
-  var el=document.getElementById('ao-status');
-  el.className='am-status'+(type?' '+type:'');
-  el.textContent=msg;
-}
-
-function aoCatalog(){
-  var lines=[];
-  PARTIDAS.forEach(function(p){
-    p.capitulos.forEach(function(cap){
-      cap.items.forEach(function(it){
-        lines.push(it.c+'|'+it.d.substring(0,90)+'|'+it.u+'|'+it.p);
-      });
-    });
-  });
-  return lines.join('\n');
-}
-
-/* ── Call Gemini API ─────────────────────────────────────── */
-async function geminiCall(parts, maxTokens){
-  var body={
-    contents:[{parts:parts}],
-    generationConfig:{maxOutputTokens:maxTokens||4096,temperature:0.1}
-  };
-  var res=await fetch(geminiUrl(_aoKey),{
-    method:'POST',
-    mode:'cors',
-    headers:{
-      'Content-Type':'application/json'
-    },
-    body:JSON.stringify(body)
-  });
-  if(!res.ok){
-    var err=await res.json().catch(function(){return{};});
-    var msg=(err.error&&err.error.message)||'Error Gemini API '+res.status;
-    /* friendly messages */
-    if(res.status===400) msg='API Key inv\xe1lida o formato de audio no soportado. Verifica la clave.';
-    if(res.status===403) msg='API Key sin permisos. Verifica que est\xe1 activa en aistudio.google.com.';
-    if(res.status===429) msg='L\xedmite de uso alcanzado. Espera 1 minuto e int\xe9ntalo de nuevo.';
-    throw new Error(msg);
-  }
-  var data=await res.json();
-  var text='';
-  try{text=data.candidates[0].content.parts[0].text;}
-  catch(e){throw new Error('Respuesta vac\xeda de Gemini. Intenta de nuevo.');}
-  return text;
-}
-
-async function aoToB64(file){
-  return new Promise(function(resolve,reject){
-    var r=new FileReader();
-    r.onload=function(e){resolve(e.target.result.split(',')[1]);};
-    r.onerror=reject;
-    r.readAsDataURL(file);
-  });
-}
-
-/* ── Main pipeline ───────────────────────────────────────── */
-async function aoRun(){
-  _aoKey=document.getElementById('ao-key').value.trim();
-  if(!_aoKey){aoStatus('error','\u26a0 Introduce tu API Key de Gemini.');return;}
-  if(!_aoFile){aoStatus('error','\u26a0 Selecciona un archivo de audio.');return;}
-
-  document.getElementById('ao-run-btn').disabled=true;
-  document.getElementById('ao-imp-btn').disabled=true;
-  aoResetSteps();
-
-  try{
-    /* ── PASO 1: TRANSCRIPCIÓN con Gemini ──────────────── */
-    aoStep(1,'active',30);
-    aoStatus('loading','Paso 1/3 \u2014 Transcribiendo el audio con Gemini\u2026 (20\u201340 seg.)');
-
-    var b64=await aoToB64(_aoFile);
-    var mtype=_aoFile.type||'audio/mpeg';
-    /* Gemini acepta audio directamente como inline_data */
-    var prompt1='Eres un experto en construcci\xf3n y obras de reforma en Espa\xf1a. '
-      +'Transcribe este audio de visita de obra de forma COMPLETA y LITERAL. '
-      +'Incluye todo lo que se dice, incluso las partes informales. '
-      +'Respeta los n\xfameros y medidas exactamente como se pronuncian. '
-      +'Si algo es ininteligible escribe [ininteligible]. '
-      +'Devuelve SOLO la transcripci\xf3n, sin ning\xfan comentario adicional.';
-
-    _aoTranscript = await geminiCall([
-      {inline_data:{mime_type:mtype,data:b64}},
-      {text:prompt1}
-    ], 4096);
-
-    aoStep(1,'done',100);
-    document.getElementById('ao-tr-sec').style.display='block';
-    document.getElementById('ao-clear-row').style.display='flex';
-    var trEl=document.getElementById('ao-transcript');
-    trEl.textContent=_aoTranscript;
-    trEl.className='am-transcript vis';
-    document.getElementById('ao-pdf-btn').disabled=false;
-
-    /* ── PASO 2+3: EXTRACCIÓN + ASIGNACIÓN BC3 ─────────── */
-    aoStep(2,'active',30);
-    aoStep(3,'active',0);
-    aoStatus('loading','Paso 2/3 \u2014 Extrayendo mediciones y asignando c\xf3digos BC3\u2026');
-
-    var cat=aoCatalog();
-    var prompt2='Eres un aparejador experto analizando la transcripci\xf3n de una visita de obra en Espa\xf1a.\n\n'
-      +'TRANSCRIPCI\xd3N:\n---\n'+_aoTranscript+'\n---\n\n'
-      +'CAT\xc1LOGO BC3 (c\xf3digo|descripci\xf3n|unidad|precio \u20ac):\n'+cat+'\n\n'
-      +'INSTRUCCIONES:\n'
-      +'- Extrae TODAS las mediciones mencionadas, incluso aproximadas ("unos 4 metros", "como 20 m\xb2").\n'
-      +'- Interpreta argot coloquial: tirar/picar/levantar=demoler, chapear=alicatar, '
-      +'enlosar/poner suelo=pavimentar, soltar=desmontar, '
-      +'fontaner\xeda nueva=instalaci\xf3n completa, electricidad nueva=instalaci\xf3n el\xe9ctrica.\n'
-      +'- Asigna el c\xf3digo BC3 m\xe1s espec\xedfico posible. Si no hay match exacto pon null.\n'
-      +'- Para medidas aproximadas usa el valor num\xe9rico mencionado, confianza "media".\n'
-      +'- Incluye el nombre de la zona/estancia en el campo zona.\n'
-      +'- No inventes mediciones que no est\xe9n en la transcripci\xf3n.\n\n'
-      +'RESPONDE \xdaNICAMENTE con JSON v\xe1lido, sin ning\xfan texto adicional ni bloques de c\xf3digo:\n'
-      +'{"mediciones":[{"codigo":"C02.D010","descripcion":"Levantado baldosa sal\xf3n","cantidad":45.5,"unidad":"m\xb2","confianza":"alta","zona":"sal\xf3n"}]}';
-
-    var r2=await geminiCall([{text:prompt2}],6144);
-
-    aoStep(2,'done',100);
-    aoStep(3,'done',100);
-
-    /* parse JSON — Gemini sometimes wraps in ```json ``` */
-    var js=r2.replace(/```json\s*/gi,'').replace(/```\s*/gi,'').trim();
-    var parsed;
-    try{parsed=JSON.parse(js);}
-    catch(e){
-      var m=js.match(/\{[\s\S]+\}/);
-      if(m)parsed=JSON.parse(m[0]);
-      else throw new Error('No se pudo parsear la respuesta. Int\xe9ntalo de nuevo.');
-    }
-    _aoMeds=parsed.mediciones||[];
-
-    aoStep(4,'done',100);
-    aoRenderResults(_aoMeds);
-
-    var matched=_aoMeds.filter(function(r){return r.codigo;}).length;
-    aoStatus('done',
-      '\u2713 Audio analizado. '
-      +_aoMeds.length+' mediciones detectadas \u2014 '
-      +matched+' asignadas a c\xf3digos BC3. '
-      +'Revisa, selecciona las correctas e importa al presupuesto.'
-    );
-    document.getElementById('ao-run-btn').disabled=false;
-    document.getElementById('ao-imp-btn').disabled=_aoMeds.length===0;
-
-  }catch(err){
-    aoStatus('error','\u2715 '+err.message);
-    document.getElementById('ao-run-btn').disabled=false;
-    [1,2,3,4].forEach(function(n){
-      if(document.getElementById('step'+n).classList.contains('active'))
-        aoStep(n,'error');
-    });
-  }
-}
-
-function aoRenderResults(meds){
-  var list=document.getElementById('ao-results');
-  list.innerHTML='';
-  document.getElementById('ao-res-sec').style.display='block';
-  if(!meds||meds.length===0){
-    list.innerHTML='<div style="padding:10px;color:#8A7E74;font-size:13px">No se detectaron mediciones claras en el audio.</div>';
-    return;
-  }
-  meds.forEach(function(r,i){
-    var matched=!!r.codigo;
-    var el=document.createElement('div');
-    el.className='am-result '+(matched?'hi':'lo');
-    el.innerHTML=
-      '<input type="checkbox" class="am-r-chk" data-i="'+i+'" '+(matched?'checked':'disabled')+'>'
-      +'<span class="am-r-code">'+(r.codigo||'&mdash;')+'</span>'
-      +'<span class="am-r-desc">'
-        +(r.zona?'<span style="font-size:10px;color:#8A7E74;margin-right:4px">['+r.zona+']</span>':'')
-        +r.descripcion
-      +'</span>'
-      +'<span class="am-r-qty">'+r.cantidad+'</span>'
-      +'<span class="am-r-unit">&nbsp;'+r.unidad+'</span>'
-      +'<span class="am-r-conf conf-'+r.confianza+'">'+r.confianza+'</span>';
-    list.appendChild(el);
-  });
-  document.getElementById('ao-selall').checked=meds.some(function(r){return r.codigo;});
-}
-
-function aoSelAll(v){
-  document.querySelectorAll('.am-r-chk:not(:disabled)').forEach(function(cb){cb.checked=v;});
-}
-
-function aoImport(){
-  var n=0;
-  document.querySelectorAll('.am-r-chk').forEach(function(cb){
-    if(!cb.checked) return;
-    var r=_aoMeds[+cb.dataset.i];
-    if(!r||!r.codigo||!r.cantidad) return;
-    PARTIDAS.forEach(function(p){
-      p.capitulos.forEach(function(cap,ci){
-        cap.items.forEach(function(it,ii){
-          if(it.c===r.codigo){S.med[gk(p.key,ci,ii)]=String(r.cantidad);n++;}
-        });
-      });
-    });
-  });
-  if(n===0){aoStatus('error','No hay mediciones con c\xf3digo BC3 v\xe1lido seleccionadas.');return;}
-  aoStatus('done','\u2713 '+n+' mediciones importadas. Cierra el panel y revisa los cap\xedtulos.');
-  document.getElementById('ao-imp-btn').disabled=true;
-  render(); buildSidebar(); updTotal();
-}
-
-function aoPrintTranscript(){
-  var d=new Date().toLocaleDateString('es-ES',{year:'numeric',month:'long',day:'numeric'});
-  var fname=(_aoFile&&_aoFile.name)||'\u2014';
-  var rows=(_aoMeds||[]).map(function(r){
-    var cc=r.confianza==='alta'?'#166534':r.confianza==='media'?'#854d0e':'#991b1b';
-    var bg=r.confianza==='alta'?'#dcfce7':r.confianza==='media'?'#fef9c3':'#fee2e2';
-    return '<tr>'
-      +'<td style="font-family:monospace;font-size:9pt">'+(r.codigo||'&mdash;')+'</td>'
-      +'<td>'+(r.zona?'<span style="color:#8A7E74">['+r.zona+'] </span>':'')+r.descripcion+'</td>'
-      +'<td style="font-family:monospace;text-align:right">'+r.cantidad+'</td>'
-      +'<td>'+r.unidad+'</td>'
-      +'<td><span style="background:'+bg+';color:'+cc+';padding:1px 6px;border-radius:4px;font-size:8.5pt">'+r.confianza+'</span></td>'
-      +'</tr>';
-  }).join('');
-
-  var html='<!DOCTYPE html><html><head><meta charset="UTF-8">'
-    +'<style>'
-    +'@page{margin:15mm 13mm;size:A4}'
-    +'body{font-family:"DM Sans",sans-serif;color:#1A1410;font-size:10pt;line-height:1.6}'
-    +'.hd{display:flex;align-items:center;gap:14px;padding-bottom:16px;margin-bottom:20px;border-bottom:2px solid #1A1410}'
-    +'.mark{width:40px;height:40px;background:#EDE6DC;border-radius:9px;display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:9px}'
-    +'.sq{border-radius:2px}'
-    +'h1{font-family:"Playfair Display",serif;font-size:18pt;font-weight:700;color:#1A1410;margin:0 0 2px}'
-    +'.sub{font-size:8pt;color:#8A7E74;letter-spacing:.07em;text-transform:uppercase}'
-    +'.meta{background:#F8F4EE;border:1px solid #E6DDD2;border-radius:9px;padding:12px 16px;display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;margin-bottom:20px;font-size:9.5pt}'
-    +'.ml{color:#8A7E74;font-size:7.5pt;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px}'
-    +'.mv{color:#1A1410;font-weight:500}'
-    +'h2{font-family:"Playfair Display",serif;font-size:13pt;font-weight:700;color:#1A1410;margin:18px 0 8px}'
-    +'pre{background:#F8F4EE;border:1px solid #E6DDD2;border-radius:8px;padding:13px;font-family:"DM Mono",monospace;font-size:8.5pt;white-space:pre-wrap;word-break:break-word;line-height:1.65}'
-    +'table{width:100%;border-collapse:collapse;font-size:9.5pt}'
-    +'th{padding:7px 10px;text-align:left;font-size:7.5pt;color:#8A7E74;text-transform:uppercase;letter-spacing:.08em;background:#F0EBE3;border-bottom:1px solid #E6DDD2}'
-    +'td{padding:8px 10px;border-bottom:1px solid #E6DDD2;vertical-align:top}'
-    +'.ft{margin-top:20px;padding-top:10px;border-top:1px solid #E6DDD2;display:flex;justify-content:space-between;font-size:7.5pt;color:#8A7E74}'
-    +'</style>'
-    +'<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500&family=DM+Mono&display=swap" rel="stylesheet">'
-    +'</head><body>'
-    +'<div class="hd">'
-    +'<div class="mark">'
-    +'<div class="sq" style="background:#C4A882"></div><div class="sq" style="background:#7A9E8E"></div>'
-    +'<div class="sq" style="background:#7A9E8E"></div><div class="sq" style="background:#C4A882;opacity:.4"></div>'
-    +'</div>'
-    +'<div><h1>ARQUA</h1><div class="sub">Reformas &middot; Informe de control de audio</div></div>'
-    +'</div>'
-    +'<div class="meta">'
-    +'<div><div class="ml">Archivo de audio</div><div class="mv">'+fname+'</div></div>'
-    +'<div><div class="ml">Fecha del informe</div><div class="mv">'+d+'</div></div>'
-    +'<div><div class="ml">Mediciones detectadas</div><div class="mv">'+_aoMeds.length+' partidas</div></div>'
-    +'<div><div class="ml">Asignadas a BC3</div><div class="mv">'+_aoMeds.filter(function(r){return r.codigo;}).length+' partidas</div></div>'
-    +'</div>'
-    +'<h2>Transcripci\xf3n literal del audio</h2>'
-    +'<pre>'+(_aoTranscript||'\u2014').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</pre>'
-    +'<h2>Mediciones detectadas</h2>'
-    +'<table><thead><tr><th>C\xf3d. BC3</th><th>Descripci\xf3n / Zona</th><th style="text-align:right">Cantidad</th><th>Ud.</th><th>Confianza</th></tr></thead>'
-    +'<tbody>'+rows+'</tbody></table>'
-    +'<div class="ft">'
-    +'<span>ARQUA Reformas &middot; Presupuestador BC3 &middot; Procesado con Gemini AI</span>'
-    +'<span>'+d+'</span>'
-    +'</div>'
-    +'</body></html>';
-
-  var w=window.open('','_blank','width=860,height=960');
-  w.document.write(html);
-  w.document.close();
-  setTimeout(function(){w.print();},600);
-}
-
-function aoClearDictado(){
-  if(!confirm('\u00bfBorrar la transcripci\xf3n y las mediciones detectadas?')) return;
-  _aoTranscript=''; _aoMeds=[];
-  document.getElementById('ao-tr-sec').style.display='none';
-  document.getElementById('ao-res-sec').style.display='none';
-  document.getElementById('ao-clear-row').style.display='none';
-  document.getElementById('ao-transcript').textContent='';
-  document.getElementById('ao-transcript').className='am-transcript';
-  document.getElementById('ao-results').innerHTML='';
-  document.getElementById('ao-imp-btn').disabled=true;
-  document.getElementById('ao-pdf-btn').disabled=true;
-  aoResetSteps();
-  aoStatus('','');
-}
-
-
-function aoToggleKey(){
-  var i=document.getElementById('ao-key');
-  i.type=i.type==='password'?'text':'password';
-}
-
-function aoToggleSave(checked){
-  try{
-    if(checked){
-      var k=document.getElementById('ao-key').value.trim();
-      if(k){ localStorage.setItem('arqua_gemini_key',k); aoShowKeySaved(); }
-      else{ alert('Introduce primero la API Key antes de guardarla.'); document.getElementById('ao-save-key').checked=false; }
-    } else {
-      localStorage.removeItem('arqua_gemini_key');
-      document.getElementById('ao-key-status').style.display='none';
-    }
-  }catch(e){}
-}
-
-function aoKeyInput(){
-  // If checkbox is checked and user changes the key, update saved value
-  try{
-    if(document.getElementById('ao-save-key').checked){
-      var k=document.getElementById('ao-key').value.trim();
-      if(k) localStorage.setItem('arqua_gemini_key',k);
-    }
-  }catch(e){}
-}
-
-function aoShowKeySaved(){
-  var el=document.getElementById('ao-key-status');
-  if(el){ el.style.display='inline'; }
-}
-
-/* ═══ END AUDIO MODULE ═══ */
-
-/* ═══ AUDIO MODULE v3 ═══ */
-var _aoFile=null,_aoTranscript='',_aoMeds=[],_aoKey='';
-var _aoMicRec=null,_aoMicActive=false,_aoMicText='',_aoCurrentTab='mic';
-
-/* ── Tab switch ── */
-function aoTab(t){
-  _aoCurrentTab=t;
-  ['mic','file','text'].forEach(function(n){
-    document.getElementById('ao-pane-'+n).style.display=n===t?'block':'none';
-    var btn=document.getElementById('aot-'+n);
-    btn.className='ao-tab'+(n===t?' ao-tab-on':'');
-  });
-  document.getElementById('ao-run-btn').disabled=true;
-  document.getElementById('ao-pipeline').style.display='none';
-  aoStatus('','');
-  aoResetSteps();
-  if(t==='mic'){
-    var txt=document.getElementById('ao-mic-text').value.trim();
-    document.getElementById('ao-run-btn').textContent='\u25b6 Analizar texto';
-    document.getElementById('ao-run-btn').disabled=txt.length<10;
-  } else if(t==='file'){
-    document.getElementById('ao-run-btn').textContent='\u25b6 Analizar audio';
-    document.getElementById('ao-run-btn').disabled=!_aoFile;
-  } else {
-    var t2=document.getElementById('ao-text-input').value.trim();
-    document.getElementById('ao-run-btn').textContent='\u25b6 Analizar texto';
-    document.getElementById('ao-run-btn').disabled=t2.length<10;
-  }
-}
-
-/* Char counters */
-setTimeout(function(){
-  var m=document.getElementById('ao-mic-text');
-  if(m) m.addEventListener('input',function(){
-    document.getElementById('ao-mic-chars').textContent=this.value.length.toLocaleString('es-ES')+' car.';
-    if(_aoCurrentTab==='mic') document.getElementById('ao-run-btn').disabled=this.value.trim().length<10;
-  });
-  var t=document.getElementById('ao-text-input');
-  if(t) t.addEventListener('input',function(){
-    document.getElementById('ao-txt-chars').textContent=this.value.length.toLocaleString('es-ES')+' car.';
-    if(_aoCurrentTab==='text') document.getElementById('ao-run-btn').disabled=this.value.trim().length<10;
-  });
-},400);
-
-function aoEyeToggle(id){var i=document.getElementById(id);i.type=i.type==='password'?'text':'password';}
-
-/* ── Mic ── */
-function aoMicToggle(){
-  if(!('webkitSpeechRecognition' in window)&&!('SpeechRecognition' in window)){
-    aoStatus('error','\u26a0 Tu navegador no soporta el micr\xf3fono. Usa Chrome o Edge.');return;
-  }
-  if(_aoMicActive){aoMicStop();return;}
-  var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
-  _aoMicRec=new SR();
-  _aoMicRec.lang='es-ES';
-  _aoMicRec.continuous=true;
-  _aoMicRec.interimResults=true;
-  _aoMicRec.maxAlternatives=1;
-  var interim='';
-  _aoMicRec.onresult=function(e){
-    var final='',int2='';
-    for(var i=e.resultIndex;i<e.results.length;i++){
-      if(e.results[i].isFinal) final+=e.results[i][0].transcript+' ';
-      else int2+=e.results[i][0].transcript;
-    }
-    if(final){_aoMicText+=final;interim='';}
-    else interim=int2;
-    var ta=document.getElementById('ao-mic-text');
-    ta.value=_aoMicText+interim;
-    document.getElementById('ao-mic-chars').textContent=ta.value.length.toLocaleString('es-ES')+' car.';
-    document.getElementById('ao-run-btn').disabled=ta.value.trim().length<10;
-  };
-  _aoMicRec.onerror=function(e){
-    aoStatus('error','\u26a0 Error de micr\xf3fono: '+e.error+'. Verifica los permisos del navegador.');
-    aoMicStop();
-  };
-  _aoMicRec.onend=function(){if(_aoMicActive){_aoMicRec.start();}};
-  _aoMicRec.start();
-  _aoMicActive=true;
-  document.getElementById('ao-mic-btn').style.background='#DC2626';
-  document.getElementById('ao-mic-btn').style.borderColor='#DC2626';
-  document.getElementById('ao-mic-icon').textContent='\u25a0';
-  document.getElementById('ao-mic-lbl').textContent='Parar dictado';
-  document.getElementById('ao-mic-indicator').style.display='flex';
-  aoStatus('loading','Escuchando\u2026 Habla con normalidad. Describe las mediciones de la obra.');
-}
-function aoMicStop(){
-  if(_aoMicRec){_aoMicRec.stop();_aoMicRec=null;}
-  _aoMicActive=false;
-  document.getElementById('ao-mic-btn').style.background='#5B21B6';
-  document.getElementById('ao-mic-btn').style.borderColor='#5B21B6';
-  document.getElementById('ao-mic-icon').textContent='\u25cf';
-  document.getElementById('ao-mic-lbl').textContent='Iniciar dictado';
-  document.getElementById('ao-mic-indicator').style.display='none';
-  var txt=document.getElementById('ao-mic-text').value.trim();
-  if(txt.length>10) aoStatus('done','\u2713 Dictado guardado ('+txt.length+' car.). Pulsa Analizar para extraer mediciones.');
-  else aoStatus('','');
-}
-
-function openAudio(){
-  // Load saved key if exists
-  try {
-    var saved = localStorage.getItem('arqua_gemini_key');
-    if(saved){
-      document.getElementById('ao-key').value = saved;
-      document.getElementById('ao-save-key').checked = true;
-      document.getElementById('ao-key-status').style.display = 'inline';
-    }
-  } catch(e){}
-  document.getElementById('ao').classList.add('open');
-}
-function closeAudio(){
-  if(_aoMicActive) aoMicStop();
-  document.getElementById('ao').classList.remove('open');
-}
-
-function aoDrop(e){
-  e.preventDefault();
-  document.getElementById('ao-drop').classList.remove('over');
-  aoFileSet(e.dataTransfer.files[0]);
-}
+function aoDrop(e){e.preventDefault();document.getElementById('ao-drop').classList.remove('over');var f=e.dataTransfer.files[0];if(f)aoFileSet(f);}
 function aoFileSet(f){
   if(!f)return;
-  if(f.size>25*1024*1024){aoStatus('error','\u26a0 El archivo supera 25 MB.');return;}
+  if(f.size>100*1024*1024){aoStatus('error','\u26a0 El archivo supera 100 MB.');return;}
   _aoFile=f;
   document.getElementById('ao-chip').style.display='flex';
   document.getElementById('ao-fname').textContent=f.name;
@@ -2970,226 +2260,125 @@ function aoFileSet(f){
   document.getElementById('ao-run-btn').disabled=false;
   aoStatus('',''); aoResetSteps();
 }
-
 function aoResetSteps(){
-  [1,2,3,4].forEach(function(n){
-    var s=document.getElementById('step'+n);
-    if(s){s.className='am-step';document.getElementById('bar'+n).style.width='0%';}
-  });
+  [1,2,3,4].forEach(function(n){document.getElementById('step'+n).className='am-step';document.getElementById('bar'+n).style.width='0%';});
   document.getElementById('ao-tr-sec').style.display='none';
   document.getElementById('ao-res-sec').style.display='none';
-  var tr=document.getElementById('ao-transcript');
-  if(tr){tr.className='am-transcript';tr.textContent='';}
+  document.getElementById('ao-transcript').className='am-transcript';
+  document.getElementById('ao-transcript').textContent='';
   document.getElementById('ao-results').innerHTML='';
   document.getElementById('ao-imp-btn').disabled=true;
   document.getElementById('ao-pdf-btn').disabled=true;
-  _aoTranscript=''; _aoMeds=[];
+  _aoTranscript='';_aoMeds=[];
 }
 function aoStep(n,state,pct){
-  var s=document.getElementById('step'+n);
-  if(!s)return;
-  s.className='am-step '+(state||'');
-  if(pct!==undefined) document.getElementById('bar'+n).style.width=pct+'%';
+  document.getElementById('step'+n).className='am-step '+(state||'');
+  if(pct!==undefined)document.getElementById('bar'+n).style.width=pct+'%';
 }
 function aoStatus(type,msg){
   var el=document.getElementById('ao-status');
   el.className='am-status'+(type?' '+type:'');
   el.textContent=msg;
 }
-
-/* ── Dispatch ── */
-function aoDispatch(){
-  if(_aoCurrentTab==='file') aoRun();
-  else aoRunText(_aoCurrentTab==='mic'
-    ? document.getElementById('ao-mic-text').value.trim()
-    : document.getElementById('ao-text-input').value.trim()
-  );
-}
-
-/* ── Run: TEXT / MIC ── */
-async function aoRunText(text){
-  var apiKey=(document.getElementById('ao-key-'+(_aoCurrentTab==='mic'?'mic':'text')).value
-             ||document.getElementById('ao-key').value).trim();
-  if(!apiKey){aoStatus('error','\u26a0 Introduce tu API Key de Anthropic.');return;}
-  if(text.length<10){aoStatus('error','\u26a0 El texto es demasiado corto.');return;}
-  document.getElementById('ao-run-btn').disabled=true;
-  document.getElementById('ao-imp-btn').disabled=true;
-  document.getElementById('ao-pipeline').style.display='block';
-  aoResetSteps();
-  _aoKey=apiKey;
-  _aoTranscript=text;
-  // For text/mic: skip step 1 (transcription), go straight to step 2+3
-  aoStep(1,'done',100);
-  aoStep(2,'active',30);
-  aoStatus('loading','Extrayendo mediciones y asignando c\xf3digos BC3\u2026');
-  try{
-    await aoExtract(text);
-    document.getElementById('ao-run-btn').disabled=false;
-  }catch(err){
-    aoStatus('error','\u2715 '+err.message);
-    document.getElementById('ao-run-btn').disabled=false;
-    aoStep(2,'error');
-  }
-}
-
-/* ── Run: AUDIO FILE ── */
-async function aoRun(){
-  _aoKey=document.getElementById('ao-key').value.trim();
-  if(!_aoKey){aoStatus('error','\u26a0 Introduce tu API Key de Anthropic.');return;}
-  if(!_aoFile){aoStatus('error','\u26a0 Selecciona un archivo de audio.');return;}
-  document.getElementById('ao-run-btn').disabled=true;
-  document.getElementById('ao-imp-btn').disabled=true;
-  document.getElementById('ao-pipeline').style.display='block';
-  aoResetSteps();
-  try{
-    /* PASO 1: TRANSCRIPCIÓN */
-    aoStep(1,'active',30);
-    aoStatus('loading','Paso 1/3 \u2014 Transcribiendo el audio\u2026 (20\u201340 seg.)');
-    var b64=await aoToB64(_aoFile);
-    var mtype=_aoFile.type||'audio/mpeg';
-    var p1='Eres un experto en construcci\xf3n y obras de reforma en Espa\xf1a. '
-      +'Transcribe el siguiente audio de visita de obra de forma COMPLETA y LITERAL. '
-      +'Incluye todo lo que se dice, incluso conversaci\xf3n informal. '
-      +'Respeta los n\xfameros exactamente como se dicen. '
-      +'Si hay ruido ininteligible escribe [ininteligible]. '
-      +'Devuelve SOLO la transcripci\xf3n, sin ning\xfan comentario.';
-    var r1=await aoCall([{role:'user',content:[
-      {type:'document',source:{type:'base64',media_type:mtype,data:b64}},
-      {type:'text',text:p1}
-    ]}],4000);
-    _aoTranscript=r1;
-    aoStep(1,'done',100);
-    document.getElementById('ao-tr-sec').style.display='block';
-    document.getElementById('ao-clear-row').style.display='flex';
-    var trEl=document.getElementById('ao-transcript');
-    trEl.textContent=_aoTranscript;
-    trEl.className='am-transcript vis';
-    document.getElementById('ao-pdf-btn').disabled=false;
-    /* PASOS 2+3: EXTRACCIÓN */
-    aoStep(2,'active',30);
-    aoStatus('loading','Paso 2/3 \u2014 Extrayendo y asignando mediciones BC3\u2026');
-    await aoExtract(_aoTranscript);
-    document.getElementById('ao-run-btn').disabled=false;
-  }catch(err){
-    aoStatus('error','\u2715 '+err.message);
-    document.getElementById('ao-run-btn').disabled=false;
-    [1,2,3,4].forEach(function(n){
-      var s=document.getElementById('step'+n);
-      if(s&&s.classList.contains('active')) aoStep(n,'error');
-    });
-  }
-}
-
-/* ── Extract mediciones from text ── */
-async function aoExtract(text){
-  var cat=aoCatalog();
-  var p2='Eres un aparejador experto analizando la transcripci\xf3n de una visita de obra.\n\n'
-    +'TRANSCRIPCI\xd3N:\n---\n'+text+'\n---\n\n'
-    +'CAT\xc1LOGO BC3 (c\xf3digo|descripci\xf3n|unidad|precio):\n'+cat+'\n\n'
-    +'INSTRUCCIONES:\n'
-    +'- Extrae TODAS las mediciones, incluso aproximadas ("unos 4 metros", "como 20 m\xb2").\n'
-    +'- Interpreta argot de obra: tirar/picar/levantar=demoler, chapear=alicatar,\n'
-    +'  enlosar/poner suelo=pavimentar, soltar=desmontar,\n'
-    +'  fontaner\xeda nueva=instalaci\xf3n completa, electricidad nueva=inst. el\xe9ctrica.\n'
-    +'- Asigna el c\xf3digo BC3 m\xe1s espec\xedfico. Si no hay match deja null.\n'
-    +'- Para medidas aproximadas usa el valor mencionado, confianza "media".\n'
-    +'- Incluye el nombre de la zona/estancia en descripcion.\n'
-    +'- No inventes mediciones que no est\xe9n en el texto.\n\n'
-    +'Responde \xdaNICAMENTE con JSON v\xe1lido:\n'
-    +'{"mediciones":[{"codigo":"C02.D010","descripcion":"Levantado baldosa sal\xf3n","cantidad":45.5,"unidad":"m\xb2","confianza":"alta","zona":"sal\xf3n"}]}';
-  aoStep(2,'active',60); aoStep(3,'active',20);
-  var r2=await aoCall([{role:'user',content:p2}],6000);
-  aoStep(2,'done',100); aoStep(3,'done',100);
-  var js=r2.replace(/```json\s*/gi,'').replace(/```\s*/gi,'').trim();
-  var parsed;
-  try{parsed=JSON.parse(js);}
-  catch(e){var m=js.match(/\{[\s\S]+\}/);if(m)parsed=JSON.parse(m[0]);else throw new Error('No se pudo parsear la respuesta.');}
-  _aoMeds=parsed.mediciones||[];
-  aoStep(4,'done',100);
-  // Show transcript for text/mic modes too
-  if(_aoCurrentTab!=='file'){
-    document.getElementById('ao-tr-sec').style.display='block';
-    var trEl2=document.getElementById('ao-transcript');
-    trEl2.textContent=text;
-    trEl2.className='am-transcript vis';
-    document.getElementById('ao-pdf-btn').disabled=false;
-  }
-  aoRenderResults(_aoMeds);
-  var matched=_aoMeds.filter(function(r){return r.codigo;}).length;
-  aoStatus('done',
-    '\u2713 An\xe1lisis completado. '
-    +_aoMeds.length+' mediciones detectadas \u2014 '
-    +matched+' asignadas a BC3. '
-    +'Selecciona las que quieras importar.'
-  );
-  document.getElementById('ao-imp-btn').disabled=_aoMeds.length===0;
-}
-
 function aoCatalog(){
   var lines=[];
-  PARTIDAS.forEach(function(p){
-    p.capitulos.forEach(function(cap){
-      cap.items.forEach(function(it){
-        lines.push(it.c+'|'+it.d.substring(0,90)+'|'+it.u+'|'+it.p);
-      });
-    });
-  });
+  PARTIDAS.forEach(function(p){p.capitulos.forEach(function(cap){cap.items.forEach(function(it){lines.push(it.c+'|'+it.d.substring(0,80)+'|'+it.u);});});});
   return lines.join('\n');
 }
-
-async function aoCall(messages,maxTokens){
-  var res=await fetch('https://api.anthropic.com/v1/messages',{
-    method:'POST',
-    headers:{'Content-Type':'application/json','x-api-key':_aoKey,'anthropic-version':'2023-06-01'},
-    body:JSON.stringify({model:'claude-opus-4-5',max_tokens:maxTokens||4000,messages:messages})
-  });
-  if(!res.ok){
-    var err=await res.json().catch(function(){return{};});
-    throw new Error((err.error&&err.error.message)||'Error API '+res.status);
-  }
-  var data=await res.json();
-  return(data.content&&data.content[0]&&data.content[0].text)||'';
+async function aoToB64(file){
+  return new Promise(function(resolve,reject){var r=new FileReader();r.onload=function(e){resolve(e.target.result.split(',')[1]);};r.onerror=reject;r.readAsDataURL(file);});
 }
 
-async function aoToB64(file){
-  return new Promise(function(resolve,reject){
-    var r=new FileReader();
-    r.onload=function(e){resolve(e.target.result.split(',')[1]);};
-    r.onerror=reject;
-    r.readAsDataURL(file);
-  });
+async function aoRun(){
+  _aoKey=document.getElementById('ao-key').value.trim();
+  if(!_aoKey){aoStatus('error','\u26a0 Introduce tu API Key de Gemini (AIzaSy...).');return;}
+  if(!_aoKey.startsWith('AIza')){aoStatus('error','\u26a0 La clave debe empezar por AIzaSy... C\xf3piala de aistudio.google.com');return;}
+  if(!_aoFile){aoStatus('error','\u26a0 Selecciona un archivo de audio.');return;}
+
+  // Save if checkbox
+  try{if(document.getElementById('ao-save-key').checked){localStorage.setItem('arqua_gemini_key',_aoKey);document.getElementById('ao-key-status').style.display='inline';}}catch(e){}
+
+  document.getElementById('ao-run-btn').disabled=true;
+  document.getElementById('ao-imp-btn').disabled=true;
+  aoResetSteps();
+
+  try{
+    // Wait for SDK
+    aoStep(1,'active',20);
+    aoStatus('loading','Cargando m\xf3dulo de IA\u2026');
+    var maxWait=80;
+    while(!window._geminiReady&&maxWait-->0) await new Promise(function(r){setTimeout(r,100);});
+    if(!window._geminiReady||!window._GoogleGenerativeAI) throw new Error('No se pudo cargar el m\xf3dulo de Gemini. Verifica tu conexi\xf3n a internet.');
+
+    var genAI=new window._GoogleGenerativeAI(_aoKey);
+    var model=genAI.getGenerativeModel({model:'gemini-2.0-flash',generationConfig:{maxOutputTokens:4096,temperature:0.1}});
+
+    /* PASO 1: TRANSCRIPCIÓN */
+    aoStep(1,'active',50);
+    aoStatus('loading','Paso 1/3 \u2014 Transcribiendo el audio\u2026 (puede tardar 30\u201360 seg.)');
+    var b64=await aoToB64(_aoFile);
+    var mtype=_aoFile.type||'audio/mpeg';
+    var r1=await model.generateContent([
+      {inlineData:{mimeType:mtype,data:b64}},
+      'Eres un experto en construcci\xf3n y reformas en Espa\xf1a. Transcribe este audio de visita de obra de forma COMPLETA y LITERAL. Incluye todo lo que se dice, incluso las partes informales. Respeta los n\xfameros y medidas exactamente como se pronuncian. Si algo es ininteligible escribe [ininteligible]. Devuelve SOLO la transcripci\xf3n, sin comentarios.'
+    ]);
+    _aoTranscript=(await r1.response).text();
+    aoStep(1,'done',100);
+    document.getElementById('ao-tr-sec').style.display='block';
+    document.getElementById('ao-transcript').textContent=_aoTranscript;
+    document.getElementById('ao-transcript').className='am-transcript vis';
+    document.getElementById('ao-pdf-btn').disabled=false;
+
+    /* PASO 2+3: EXTRACCIÓN + BC3 */
+    aoStep(2,'active',30); aoStep(3,'active',0);
+    aoStatus('loading','Paso 2/3 \u2014 Extrayendo mediciones y asignando c\xf3digos BC3\u2026');
+    var model2=genAI.getGenerativeModel({model:'gemini-2.0-flash',generationConfig:{maxOutputTokens:6144,temperature:0.1}});
+    var prompt2='Eres un aparejador experto analizando la transcripci\xf3n de una visita de obra en Espa\xf1a.\n\nTRANSCRIPCI\xd3N:\n---\n'+_aoTranscript+'\n---\n\nCAT\xc1LOGO BC3 (c\xf3digo|descripci\xf3n|unidad):\n'+aoCatalog()+'\n\nINSTRUCCIONES:\n- Extrae TODAS las mediciones, incluso aproximadas (unos 4 m, como 20 m\xb2).\n- Interpreta argot: tirar/picar=demoler, chapear=alicatar, enlosar=pavimentar, soltar=desmontar.\n- Asigna el c\xf3digo BC3 m\xe1s espec\xedfico. Si no hay match exacto pon null.\n- Para medidas aproximadas usa el valor mencionado, confianza "media".\n- Incluye la zona/estancia en el campo zona.\n- No inventes mediciones que no est\xe9n en la transcripci\xf3n.\n\nRESPONDE \xdaNICAMENTE con JSON v\xe1lido:\n{"mediciones":[{"codigo":"C02.D010","descripcion":"Levantado baldosa sal\xf3n","cantidad":45.5,"unidad":"m\xb2","confianza":"alta","zona":"sal\xf3n"}]}';
+    var r2=await model2.generateContent([prompt2]);
+    var raw=(await r2.response).text();
+    aoStep(2,'done',100); aoStep(3,'done',100);
+
+    var js=raw.replace(/```json\s*/gi,'').replace(/```\s*/gi,'').trim();
+    var parsed;
+    try{parsed=JSON.parse(js);}catch(e){var m=js.match(/\{[\s\S]+\}/);if(m)parsed=JSON.parse(m[0]);else throw new Error('No se pudo parsear la respuesta.');}
+    _aoMeds=parsed.mediciones||[];
+    aoStep(4,'done',100);
+    aoRenderResults(_aoMeds);
+    var matched=_aoMeds.filter(function(r){return r.codigo;}).length;
+    aoStatus('done','\u2713 '+_aoMeds.length+' mediciones detectadas \u2014 '+matched+' asignadas a BC3. Revisa, selecciona e importa.');
+    document.getElementById('ao-run-btn').disabled=false;
+    document.getElementById('ao-imp-btn').disabled=_aoMeds.length===0;
+
+  }catch(err){
+    var msg=err.message||String(err);
+    if(msg.includes('API_KEY_INVALID')||msg.includes('API key')||msg.includes('403')) msg='API Key inv\xe1lida. Verif\xedcala en aistudio.google.com';
+    if(msg.includes('429')||msg.includes('quota')) msg='L\xedmite de uso alcanzado. Espera 1 minuto e int\xe9ntalo.';
+    if(msg.includes('Failed to fetch')||msg.includes('NetworkError')) msg='Error de red. Aseg\xfarate de estar en HTTPS (GitHub Pages), no abriendo el archivo local.';
+    aoStatus('error','\u2715 '+msg);
+    document.getElementById('ao-run-btn').disabled=false;
+    [1,2,3,4].forEach(function(n){if(document.getElementById('step'+n).classList.contains('active'))aoStep(n,'error');});
+  }
 }
 
 function aoRenderResults(meds){
   var list=document.getElementById('ao-results');
   list.innerHTML='';
   document.getElementById('ao-res-sec').style.display='block';
-  if(!meds||meds.length===0){
-    list.innerHTML='<div style="padding:10px;color:#8A7E74;font-size:13px">No se detectaron mediciones claras.</div>';
-    return;
-  }
+  if(!meds||meds.length===0){list.innerHTML='<div style="padding:10px;color:#8A7E74;font-size:13px">No se detectaron mediciones claras.</div>';return;}
   meds.forEach(function(r,i){
-    var matched=!!r.codigo;
     var el=document.createElement('div');
-    el.className='am-result '+(matched?'hi':'lo');
-    el.innerHTML=
-      '<input type="checkbox" class="am-r-chk" data-i="'+i+'" '+(matched?'checked':'disabled')+'>'
+    el.className='am-result '+(r.codigo?'hi':'lo');
+    el.innerHTML='<input type="checkbox" class="am-r-chk" data-i="'+i+'" '+(r.codigo?'checked':'disabled')+'>'
       +'<span class="am-r-code">'+(r.codigo||'&mdash;')+'</span>'
-      +'<span class="am-r-desc">'
-        +(r.zona?'<span style="font-size:10px;color:#8A7E74;margin-right:4px">['+r.zona+']</span>':'')
-        +r.descripcion
-      +'</span>'
-      +'<span class="am-r-qty">'+r.cantidad+'</span>'
-      +'<span class="am-r-unit">&nbsp;'+r.unidad+'</span>'
+      +'<span class="am-r-desc">'+(r.zona?'<span style="font-size:10px;color:#8A7E74;margin-right:4px">['+r.zona+']</span>':'')+r.descripcion+'</span>'
+      +'<span class="am-r-qty">'+r.cantidad+'</span><span class="am-r-unit">&nbsp;'+r.unidad+'</span>'
       +'<span class="am-r-conf conf-'+r.confianza+'">'+r.confianza+'</span>';
     list.appendChild(el);
   });
   document.getElementById('ao-selall').checked=meds.some(function(r){return r.codigo;});
 }
 
-function aoSelAll(v){
-  document.querySelectorAll('.am-r-chk:not(:disabled)').forEach(function(cb){cb.checked=v;});
-}
+function aoSelAll(v){document.querySelectorAll('.am-r-chk:not(:disabled)').forEach(function(cb){cb.checked=v;});}
 
 function aoImport(){
   var n=0;
@@ -3197,152 +2386,46 @@ function aoImport(){
     if(!cb.checked)return;
     var r=_aoMeds[+cb.dataset.i];
     if(!r||!r.codigo||!r.cantidad)return;
-    PARTIDAS.forEach(function(p){
-      p.capitulos.forEach(function(cap,ci){
-        cap.items.forEach(function(it,ii){
-          if(it.c===r.codigo){S.med[gk(p.key,ci,ii)]=String(r.cantidad);n++;}
-        });
-      });
-    });
+    PARTIDAS.forEach(function(p){p.capitulos.forEach(function(cap,ci){cap.items.forEach(function(it,ii){if(it.c===r.codigo){S.med[gk(p.key,ci,ii)]=String(r.cantidad);n++;}});});});
   });
-  if(n===0){aoStatus('error','No hay mediciones seleccionadas con c\xf3digo BC3 v\xe1lido.');return;}
-  aoStatus('done','\u2713 '+n+' mediciones importadas. Pulsa Cerrar y revisa los cap\xedtulos.');
+  if(n===0){aoStatus('error','No hay mediciones con c\xf3digo BC3 v\xe1lido.');return;}
+  aoStatus('done','\u2713 '+n+' mediciones importadas. Cierra y revisa los cap\xedtulos.');
   document.getElementById('ao-imp-btn').disabled=true;
   render();buildSidebar();updTotal();
 }
 
+function aoClearDictado(){
+  if(!confirm('\xbfBorrar la transcripci\xf3n y las mediciones?'))return;
+  _aoTranscript='';_aoMeds=[];aoResetSteps();aoStatus('','');
+}
+function aoToggleKey(){var i=document.getElementById('ao-key');i.type=i.type==='password'?'text':'password';}
+function aoKeyInput(){try{if(document.getElementById('ao-save-key').checked){var k=document.getElementById('ao-key').value.trim();if(k)localStorage.setItem('arqua_gemini_key',k);}}catch(e){}}
+function aoToggleSave(checked){
+  try{
+    if(checked){var k=document.getElementById('ao-key').value.trim();if(k){localStorage.setItem('arqua_gemini_key',k);document.getElementById('ao-key-status').style.display='inline';}else{document.getElementById('ao-save-key').checked=false;}}
+    else{localStorage.removeItem('arqua_gemini_key');document.getElementById('ao-key-status').style.display='none';}
+  }catch(e){}
+}
+
 function aoPrintTranscript(){
   var d=new Date().toLocaleDateString('es-ES',{year:'numeric',month:'long',day:'numeric'});
-  var fname=(_aoFile&&_aoFile.name)||(_aoCurrentTab==='mic'?'Dictado de voz':'Texto pegado');
   var rows=(_aoMeds||[]).map(function(r){
     var cc=r.confianza==='alta'?'#166534':r.confianza==='media'?'#854d0e':'#991b1b';
     var bg=r.confianza==='alta'?'#dcfce7':r.confianza==='media'?'#fef9c3':'#fee2e2';
-    return '<tr>'
-      +'<td style="font-family:monospace;font-size:9pt;white-space:nowrap">'+(r.codigo||'&mdash;')+'</td>'
-      +'<td>'+(r.zona?'<span style="color:#8A7E74;font-size:8.5pt">['+r.zona+'] </span>':'')+r.descripcion+'</td>'
-      +'<td style="font-family:monospace;text-align:right;white-space:nowrap">'+r.cantidad+'</td>'
-      +'<td style="white-space:nowrap">'+r.unidad+'</td>'
-      +'<td><span style="background:'+bg+';color:'+cc+';padding:1px 6px;border-radius:4px;font-size:8pt;white-space:nowrap">'+r.confianza+'</span></td>'
-      +'</tr>';
+    return '<tr><td style="font-family:monospace;font-size:9pt">'+(r.codigo||'&mdash;')+'</td><td>'+(r.zona?'<span style="color:#8A7E74">['+r.zona+'] </span>':'')+r.descripcion+'</td><td style="font-family:monospace;text-align:right">'+r.cantidad+'</td><td>'+r.unidad+'</td><td><span style="background:'+bg+';color:'+cc+';padding:1px 6px;border-radius:4px;font-size:8.5pt">'+r.confianza+'</span></td></tr>';
   }).join('');
-  var html='<!DOCTYPE html><html><head><meta charset="UTF-8">'
-    +'<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500&family=DM+Mono&display=swap" rel="stylesheet">'
-    +'<style>'
-    +'@page{margin:15mm 13mm;size:A4}'
-    +'*{box-sizing:border-box}'
-    +'body{font-family:"DM Sans",sans-serif;color:#1A1410;font-size:10pt;line-height:1.6;margin:0;padding:0}'
-    +'.hd{display:flex;align-items:center;gap:14px;padding-bottom:16px;margin-bottom:20px;border-bottom:2px solid #1A1410}'
-    +'.lm{width:38px;height:38px;background:#EDE6DC;border-radius:8px;display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:8px;flex-shrink:0}'
-    +'.sq{border-radius:2px}'
-    +'h1{font-family:"Playfair Display",serif;font-size:20pt;font-weight:700;color:#1A1410;margin:0 0 2px}'
-    +'.sub{font-size:8pt;color:#8A7E74;letter-spacing:.08em;text-transform:uppercase}'
-    +'.meta{background:#F8F4EE;border:1px solid #E6DDD2;border-radius:9px;padding:12px 16px;display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;margin-bottom:20px;font-size:9.5pt}'
-    +'.ml{color:#8A7E74;font-size:7.5pt;text-transform:uppercase;letter-spacing:.09em;margin-bottom:2px}'
-    +'.mv{color:#1A1410;font-weight:500}'
-    +'h2{font-family:"Playfair Display",serif;font-size:13pt;font-weight:700;color:#1A1410;margin:18px 0 8px}'
-    +'pre{background:#F8F4EE;border:1px solid #E6DDD2;border-radius:8px;padding:13px;font-family:"DM Mono",monospace;font-size:8.5pt;white-space:pre-wrap;word-break:break-word;line-height:1.65}'
-    +'table{width:100%;border-collapse:collapse;font-size:9.5pt}'
-    +'th{padding:7px 10px;text-align:left;font-size:7.5pt;color:#8A7E74;text-transform:uppercase;letter-spacing:.09em;background:#F0EBE3;border-bottom:1px solid #E6DDD2}'
-    +'td{padding:7px 10px;border-bottom:1px solid #E6DDD2;vertical-align:top}'
-    +'.ft{margin-top:20px;padding-top:10px;border-top:1px solid #E6DDD2;display:flex;justify-content:space-between;font-size:7.5pt;color:#8A7E74}'
-    +'</style></head><body>'
-    +'<div class="hd">'
-    +'<div class="lm">'
-    +'<div class="sq" style="background:#C4A882"></div><div class="sq" style="background:#7A9E8E"></div>'
-    +'<div class="sq" style="background:#7A9E8E"></div><div class="sq" style="background:#C4A882;opacity:.4"></div>'
-    +'</div>'
-    +'<div><h1>ARQUA</h1><div class="sub">Reformas &middot; Informe de control de audio</div></div>'
-    +'</div>'
-    +'<div class="meta">'
-    +'<div><div class="ml">Origen</div><div class="mv">'+fname+'</div></div>'
-    +'<div><div class="ml">Fecha</div><div class="mv">'+d+'</div></div>'
-    +'<div><div class="ml">Mediciones detectadas</div><div class="mv">'+_aoMeds.length+' partidas</div></div>'
-    +'<div><div class="ml">Asignadas a BC3</div><div class="mv">'+_aoMeds.filter(function(r){return r.codigo;}).length+' partidas</div></div>'
-    +'</div>'
-    +'<h2>Transcripci\xf3n literal</h2>'
-    +'<pre>'+(_aoTranscript||'\u2014').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</pre>'
-    +'<h2>Mediciones detectadas</h2>'
-    +'<table><thead><tr><th>C\xf3d. BC3</th><th>Descripci\xf3n / Zona</th><th style="text-align:right">Cant.</th><th>Ud.</th><th>Confianza</th></tr></thead>'
-    +'<tbody>'+rows+'</tbody></table>'
-    +'<div class="ft">'
-    +'<span>ARQUA Reformas &middot; Presupuestador BC3 &middot; Informe generado autom\xe1ticamente</span>'
-    +'<span>'+d+'</span>'
-    +'</div>'
+  var html='<!DOCTYPE html><html><head><meta charset="UTF-8"><style>@page{margin:15mm 13mm;size:A4}body{font-family:DM Sans,sans-serif;color:#1A1410;font-size:10pt;line-height:1.6}.hd{display:flex;align-items:center;gap:14px;padding-bottom:16px;margin-bottom:20px;border-bottom:2px solid #1A1410}.mark{width:40px;height:40px;background:#EDE6DC;border-radius:9px;display:grid;grid-template-columns:1fr 1fr;gap:3px;padding:9px}.sq{border-radius:2px}h1{font-family:Playfair Display,serif;font-size:18pt;font-weight:700;color:#1A1410;margin:0 0 2px}.sub{font-size:8pt;color:#8A7E74;letter-spacing:.07em;text-transform:uppercase}.meta{background:#F8F4EE;border:1px solid #E6DDD2;border-radius:9px;padding:12px 16px;display:grid;grid-template-columns:1fr 1fr;gap:8px 20px;margin-bottom:20px;font-size:9.5pt}h2{font-family:Playfair Display,serif;font-size:13pt;font-weight:700;color:#1A1410;margin:18px 0 8px}pre{background:#F8F4EE;border:1px solid #E6DDD2;border-radius:8px;padding:13px;font-family:DM Mono,monospace;font-size:8.5pt;white-space:pre-wrap;word-break:break-word;line-height:1.65}table{width:100%;border-collapse:collapse;font-size:9.5pt}th{padding:7px 10px;text-align:left;font-size:7.5pt;color:#8A7E74;text-transform:uppercase;letter-spacing:.08em;background:#F0EBE3;border-bottom:1px solid #E6DDD2}td{padding:8px 10px;border-bottom:1px solid #E6DDD2;vertical-align:top}.ft{margin-top:20px;padding-top:10px;border-top:1px solid #E6DDD2;display:flex;justify-content:space-between;font-size:7.5pt;color:#8A7E74}</style><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@400;500&family=DM+Mono&display=swap" rel="stylesheet"></head><body>'
+    +'<div class="hd"><div class="mark"><div class="sq" style="background:#C4A882"></div><div class="sq" style="background:#7A9E8E"></div><div class="sq" style="background:#7A9E8E"></div><div class="sq" style="background:#C4A882;opacity:.4"></div></div><div><h1>ARQUA</h1><div class="sub">Reformas &middot; Informe de control de audio</div></div></div>'
+    +'<div class="meta"><div><div style="font-size:7.5pt;color:#8A7E74;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px">Archivo</div><div style="font-weight:500">'+(_aoFile&&_aoFile.name||'&mdash;')+'</div></div><div><div style="font-size:7.5pt;color:#8A7E74;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px">Fecha</div><div style="font-weight:500">'+d+'</div></div><div><div style="font-size:7.5pt;color:#8A7E74;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px">Mediciones</div><div style="font-weight:500">'+_aoMeds.length+'</div></div><div><div style="font-size:7.5pt;color:#8A7E74;text-transform:uppercase;letter-spacing:.08em;margin-bottom:2px">Asignadas BC3</div><div style="font-weight:500">'+_aoMeds.filter(function(r){return r.codigo;}).length+'</div></div></div>'
+    +'<h2>Transcripci\xf3n literal</h2><pre>'+(_aoTranscript||'\u2014').replace(/</g,'&lt;').replace(/>/g,'&gt;')+'</pre>'
+    +'<h2>Mediciones detectadas</h2><table><thead><tr><th>C\xf3d. BC3</th><th>Descripci\xf3n / Zona</th><th style="text-align:right">Cantidad</th><th>Ud.</th><th>Confianza</th></tr></thead><tbody>'+rows+'</tbody></table>'
+    +'<div class="ft"><span>ARQUA Reformas &middot; Presupuestador BC3 &middot; Gemini AI</span><span>'+d+'</span></div>'
     +'</body></html>';
   var w=window.open('','_blank','width=860,height=960');
   w.document.write(html);w.document.close();
   setTimeout(function(){w.print();},600);
 }
-
-function aoClearDictado(){
-  if(!confirm('\u00bfBorrar la transcripci\xf3n y las mediciones detectadas?')) return;
-  _aoTranscript=''; _aoMeds=[];
-  document.getElementById('ao-tr-sec').style.display='none';
-  document.getElementById('ao-res-sec').style.display='none';
-  document.getElementById('ao-clear-row').style.display='none';
-  document.getElementById('ao-transcript').textContent='';
-  document.getElementById('ao-transcript').className='am-transcript';
-  document.getElementById('ao-results').innerHTML='';
-  document.getElementById('ao-imp-btn').disabled=true;
-  document.getElementById('ao-pdf-btn').disabled=true;
-  aoResetSteps();
-  aoStatus('','');
-}
-
-
-function aoToggleKey(){
-  var i=document.getElementById('ao-key');
-  i.type=i.type==='password'?'text':'password';
-}
-
-function aoToggleSave(checked){
-  try{
-    if(checked){
-      var k=document.getElementById('ao-key').value.trim();
-      if(k){ localStorage.setItem('arqua_gemini_key',k); aoShowKeySaved(); }
-      else{ alert('Introduce primero la API Key antes de guardarla.'); document.getElementById('ao-save-key').checked=false; }
-    } else {
-      localStorage.removeItem('arqua_gemini_key');
-      document.getElementById('ao-key-status').style.display='none';
-    }
-  }catch(e){}
-}
-
-function aoKeyInput(){
-  // If checkbox is checked and user changes the key, update saved value
-  try{
-    if(document.getElementById('ao-save-key').checked){
-      var k=document.getElementById('ao-key').value.trim();
-      if(k) localStorage.setItem('arqua_gemini_key',k);
-    }
-  }catch(e){}
-}
-
-function aoShowKeySaved(){
-  var el=document.getElementById('ao-key-status');
-  if(el){ el.style.display='inline'; }
-}
-
 /* ═══ END AUDIO MODULE ═══ */
-
-
-// Detect file:// protocol and warn user
-(function(){
-  if(window.location.protocol==='file:'){
-    setTimeout(function(){
-      var warn=document.createElement('div');
-      warn.style.cssText='position:fixed;top:0;left:0;right:0;z-index:99999;background:#1A1410;color:#F8F4EE;'+
-        'padding:10px 20px;font-family:DM Sans,sans-serif;font-size:13px;display:flex;align-items:center;'+
-        'justify-content:space-between;gap:16px;';
-      warn.innerHTML=
-        '<span>&#x26A0; <strong>Modo local:</strong> la funci\xf3n Audio IA no funciona abriendo el archivo directamente. '+
-        'Usa Live Server (VS Code) o sube la app a GitHub Pages.</span>'+
-        '<button onclick="this.parentNode.remove()" style="background:rgba(255,255,255,.15);border:none;color:#F8F4EE;'+
-        'padding:4px 12px;border-radius:6px;cursor:pointer;font-family:DM Sans,sans-serif;font-size:12px">Entendido</button>';
-      document.body.appendChild(warn);
-    },800);
-  }
-})();
 
 </script>
 </body>
